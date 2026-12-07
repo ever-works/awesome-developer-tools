@@ -1,0 +1,870 @@
+# Awesome Developer Tools
+
+A curated directory of developer tools: editors and IDEs, AI coding assistants, API and testing tools, CI/CD, observability, database tools, CLIs, documentation, security and infrastructure.
+
+## 📑 Table of Contents
+
+- [AI Coding Assistants (26)](#ai-coding-assistants)
+- [API Development & Testing (52)](#api-development--testing)
+- [CI/CD & Build (49)](#cicd--build)
+- [Code Editors & IDEs (38)](#code-editors--ides)
+- [Database Tools (69)](#database-tools)
+- [Design-to-Code & Frontend Tools (49)](#design-to-code--frontend-tools)
+- [Documentation (39)](#documentation)
+- [Infrastructure & DevOps (90)](#infrastructure--devops)
+- [Local Development & Environments (45)](#local-development--environments)
+- [Observability & Debugging (75)](#observability--debugging)
+- [Security & Secrets (62)](#security--secrets)
+- [Terminal & CLI Tools (71)](#terminal--cli-tools)
+- [Testing & QA (71)](#testing--qa)
+- [Version Control & Code Review (40)](#version-control--code-review)
+
+
+## AI Coding Assistants
+
+- [Aider](https://aider.chat/) - Terminal pair programming tool that edits files in a Git repo using the LLM you configure. ([Read more](/details/aider.md)) `Open Source` `AI-Powered`
+- [Amazon Q Developer](https://aws.amazon.com/q/developer/) - AWS assistant for coding, debugging and cloud tasks in IDEs and the command line. ([Read more](/details/amazon-q-developer.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Amp](https://ampcode.com/) - Coding agent from Sourcegraph usable from the terminal and editor extensions. ([Read more](/details/amp.md)) `Paid` `AI-Powered`
+- [Augment Code](https://www.augmentcode.com/) - AI coding assistant that indexes large codebases to answer questions and make changes. ([Read more](/details/augment-code.md)) `Paid` `AI-Powered`
+- [Bito](https://bito.ai/) - Developer tool whose Governor component reads your code and routes each coding-agent request to a suitable model, aiming to lower agent costs. Works with Claude Code, Cursor and Codex. ([Read more](/details/bito.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Bolt.new](https://bolt.new/) - Browser tool from StackBlitz that generates and runs full-stack apps from prompts. ([Read more](/details/bolt-new.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that works in the terminal and IDEs on a local codebase. ([Read more](/details/claude-code.md)) `Paid` `AI-Powered` `CLI`
+- [Cline](https://cline.bot/) - Autonomous coding agent extension for VS Code that edits files and runs commands with approval. ([Read more](/details/cline.md)) `Open Source` `AI-Powered`
+- [Cursor](https://cursor.com/) - AI-first code editor derived from VS Code with chat, inline edits and an agent mode. ([Read more](/details/cursor.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Devin](https://devin.ai/) - Autonomous software engineering agent from Cognition that works from tickets and prompts. ([Read more](/details/devin.md)) `Paid` `AI-Powered`
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent that uses Gemini models for coding and shell tasks. ([Read more](/details/gemini-cli.md)) `Open Source` `AI-Powered` `CLI`
+- [Goose](https://block.github.io/goose/) - Open-source local agent from Block that automates engineering tasks with MCP tools. ([Read more](/details/goose.md)) `Open Source` `AI-Powered`
+- [Kiro](https://kiro.dev/) - AWS agentic IDE that turns prompts into specs, tasks and code. ([Read more](/details/kiro.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Lovable](https://lovable.dev/) - Prompt-driven app builder that produces React projects connected to GitHub. ([Read more](/details/lovable.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Ona](https://ona.com/) - Cloud platform, formerly Gitpod, for running AI software engineering agents in managed environments with orchestration, governance and security controls. ([Read more](/details/ona.md)) `Freemium` `Free Plan`
+- [OpenAI Codex](https://openai.com/codex/) - OpenAI coding agent available as a CLI, IDE extension and cloud service. ([Read more](/details/openai-codex.md)) `Paid` `AI-Powered` `CLI`
+- [OpenCode](https://opencode.ai/) - Open-source terminal coding agent with a TUI that supports many model providers. ([Read more](/details/opencode.md)) `Open Source` `AI-Powered`
+- [OpenHands](https://www.openhands.dev/) - Open-source platform for AI software agents that write code and run commands in a sandbox. ([Read more](/details/openhands.md)) `Open Source` `AI-Powered`
+- [Pieces](https://pieces.app/) - Tool that builds a memory of your work across apps so you can recover past decisions, resume tasks and feed context into other AI tools. ([Read more](/details/pieces.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Qodo](https://www.qodo.ai/) - AI code integrity platform for test generation and code review, formerly CodiumAI. ([Read more](/details/qodo.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Refact.ai](https://refact.ai/) - AI coding agent with a self-hosted option for JetBrains and VS Code users. ([Read more](/details/refact-ai.md)) `Open Source` `AI-Powered` `Self-Hosted`
+- [Sourcery](https://www.sourcery.ai/) - AI-powered code reviewer and refactoring tool for pull requests and editors. ([Read more](/details/sourcery.md)) `Freemium` `Free Plan` `AI-Powered` `Code Review`
+- [SWE-agent](https://swe-agent.com/) - Princeton project that lets a language model fix GitHub issues autonomously. ([Read more](/details/swe-agent.md)) `Open Source` `AI-Powered`
+- [Trae](https://www.trae.ai/) - AI-native IDE from ByteDance with chat and builder modes. ([Read more](/details/trae.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Void](https://voideditor.com/) - Open-source AI code editor forked from VS Code that connects to any model. ([Read more](/details/void.md)) `Open Source` `AI-Powered`
+- [Zencoder](https://zencoder.ai/) - AI coding agents for IDEs that generate code, tests and repairs using repo context. ([Read more](/details/zencoder.md)) `Freemium` `Free Plan` `AI-Powered`
+
+## API Development & Testing
+
+- [Altair GraphQL Client](https://altairgraphql.dev/) - Feature-rich GraphQL client available as desktop app and browser extension. ([Read more](/details/altair-graphql-client.md)) `Open Source` `API`
+- [Apache APISIX](https://apisix.apache.org/) - Dynamic cloud-native API gateway with plugin support under the Apache Software Foundation. ([Read more](/details/apache-apisix.md)) `Open Source` `API`
+- [Apicurio Studio](https://www.apicur.io/studio/) - Web-based tool for designing OpenAPI and AsyncAPI documents. ([Read more](/details/apicurio-studio.md)) `Open Source` `API` `OpenAPI`
+- [Apidog](https://apidog.com/) - All-in-one tool for API design, debugging, testing, mocking and docs. ([Read more](/details/apidog.md)) `Freemium` `Free Plan` `API`
+- [AsyncAPI](https://www.asyncapi.com/) - Specification and tooling for describing event-driven APIs. ([Read more](/details/asyncapi.md)) `Open Source` `API`
+- [Beeceptor](https://beeceptor.com/) - Hosted tool for mocking and inspecting HTTP endpoints with rules. ([Read more](/details/beeceptor.md)) `Freemium` `Free Plan` `API` `Mocking`
+- [Bruno](https://www.usebruno.com/) - Open-source API client that stores collections as plain files so they can live in Git. ([Read more](/details/bruno.md)) `Open Source` `API`
+- [Buf](https://buf.build/) - Toolchain for Protocol Buffers with a CLI, linting, breaking-change checks and a schema registry. ([Read more](/details/buf.md)) `Freemium` `Free Plan` `API`
+- [Charles Proxy](https://www.charlesproxy.com/) - Debugging proxy for viewing HTTP and HTTPS traffic between apps and the internet. ([Read more](/details/charles-proxy.md)) `Paid` `API`
+- [Connect RPC](https://connectrpc.com/) - Family of libraries for building browser and gRPC-compatible HTTP APIs from Protobuf. ([Read more](/details/connect-rpc.md)) `Open Source` `API`
+- [Fern](https://buildwithfern.com/) - Generates SDKs and API reference docs from API definitions. ([Read more](/details/fern.md)) `Freemium` `Free Plan` `API` `Docs`
+- [Fiddler](https://www.telerik.com/fiddler) - Web debugging proxy family from Progress Telerik with Everywhere and Classic editions. ([Read more](/details/fiddler.md)) `Freemium` `Free Plan` `API`
+- [GraphiQL](https://github.com/graphql/graphiql) - Reference in-browser IDE for exploring and querying GraphQL APIs, part of a wider GraphQL language tooling ecosystem. ([Read more](/details/graphiql.md)) `Open Source` `API`
+- [GraphQL Code Generator](https://the-guild.dev/graphql/codegen) - Generates typed code from GraphQL schemas and operations. ([Read more](/details/graphql-code-generator.md)) `Open Source` `API`
+- [gRPCurl](https://github.com/fullstorydev/grpcurl) - Command-line tool like curl for talking to gRPC servers. ([Read more](/details/grpcurl.md)) `Open Source` `API` `CLI`
+- [Hasura](https://hasura.io/) - Data access platform behind a GraphQL engine that exposes databases as APIs, and PromptQL for connecting AI to data. ([Read more](/details/hasura.md)) `Freemium` `Free Plan` `API`
+- [Hookdeck](https://hookdeck.com/) - Event gateway for receiving, queuing, retrying and inspecting webhooks. ([Read more](/details/hookdeck.md)) `Freemium` `Free Plan` `API`
+- [Hoppscotch](https://hoppscotch.io/) - Open-source API development ecosystem with a browser client, CLI and self-hosting option. ([Read more](/details/hoppscotch.md)) `Open Source` `API`
+- [HTTPie](https://httpie.io/) - Human-friendly HTTP client with a command-line tool and a desktop and web app. ([Read more](/details/httpie.md)) `Freemium` `Free Plan` `API` `CLI`
+- [Hurl](https://hurl.dev/) - Command-line tool that runs HTTP requests defined in plain text with assertions. ([Read more](/details/hurl.md)) `Open Source` `API`
+- [Insomnia](https://insomnia.rest/) - API client by Kong that handles REST, GraphQL and gRPC with local and cloud storage. ([Read more](/details/insomnia.md)) `Freemium` `Free Plan` `API`
+- [JSON Server](https://github.com/typicode/json-server) - Spins up a fake REST API from a JSON file in seconds. ([Read more](/details/json-server.md)) `Open Source` `API` `Mocking`
+- [Kong Gateway](https://konghq.com/products/kong-gateway) - API gateway built on Nginx with a plugin system and an open-source edition. ([Read more](/details/kong-gateway.md)) `Freemium` `Free Plan` `API`
+- [mitmproxy](https://mitmproxy.org/) - Interactive HTTPS proxy with console, web and scripting interfaces for debugging traffic. ([Read more](/details/mitmproxy.md)) `Open Source` `API`
+- [Mockoon](https://mockoon.com/) - Desktop app and CLI for running local mock REST APIs with no code. ([Read more](/details/mockoon.md)) `Open Source` `API` `Mocking`
+- [MockServer](https://www.mock-server.com/) - Server that mocks or proxies HTTP and HTTPS services for tests. ([Read more](/details/mockserver.md)) `Open Source` `API` `Mocking`
+- [OpenAPI Generator](https://openapi-generator.tech/) - Generates client libraries, server stubs and docs from OpenAPI definitions. ([Read more](/details/openapi-generator.md)) `Open Source` `API` `OpenAPI`
+- [PostGraphile](https://postgraphile.org/postgraphile/4/) - Builds a GraphQL API automatically from a PostgreSQL schema. ([Read more](/details/postgraphile.md)) `Open Source` `API`
+- [Posting](https://posting.sh/) - Terminal-based API client with a keyboard-driven interface. ([Read more](/details/posting.md)) `Open Source` `API`
+- [Postman](https://www.postman.com/) - API platform for designing, testing, documenting and monitoring APIs with team workspaces. ([Read more](/details/postman.md)) `Freemium` `Free Plan` `API`
+- [Prism](https://stoplight.io/open-source/prism) - HTTP mock server that serves responses from an OpenAPI description. ([Read more](/details/prism.md)) `Open Source` `API` `Mocking` `OpenAPI`
+- [Proxyman](https://proxyman.com/) - Native HTTP debugging proxy for macOS, Windows and Linux with a modern interface. ([Read more](/details/proxyman.md)) `Freemium` `Free Plan` `API`
+- [RapidAPI for Mac](https://paw.cloud/) - Native Mac API client formerly known as Paw. ([Read more](/details/rapidapi-for-mac.md)) `Free Plan` `API`
+- [Redoc](https://redocly.com/redoc/) - Generates a three-panel documentation page from an OpenAPI file. ([Read more](/details/redoc.md)) `Open Source` `API` `OpenAPI` `Docs`
+- [Redocly](https://redocly.com/) - API documentation and governance tools built around OpenAPI, with an open-source CLI. ([Read more](/details/redocly.md)) `Freemium` `Free Plan` `API` `OpenAPI` `Docs`
+- [Requestly](https://requestly.com/) - API client for designing, building and testing APIs, with Git-based collaboration; also known for intercepting and mocking HTTP requests. ([Read more](/details/requestly.md)) `Freemium` `Free Plan` `API`
+- [Restfox](https://restfox.dev/) - Offline-first HTTP client that runs in the browser or as a desktop app. ([Read more](/details/restfox.md)) `Open Source` `API`
+- [Scalar](https://scalar.com/) - Open-source API reference and client generated from OpenAPI documents. ([Read more](/details/scalar.md)) `Open Source` `API` `OpenAPI` `Docs`
+- [Spectral](https://stoplight.io/open-source/spectral) - Flexible linter for JSON and YAML documents including OpenAPI descriptions. ([Read more](/details/spectral.md)) `Open Source` `API` `OpenAPI`
+- [Stainless](https://www.stainless.com/) - SDK generation company for typed API client libraries; its site now announces that the team has joined Anthropic. ([Read more](/details/stainless.md)) `Paid` `API` `OpenAPI`
+- [Stoplight](https://stoplight.io/) - API design and documentation platform with a visual OpenAPI editor. ([Read more](/details/stoplight.md)) `Paid` `API` `OpenAPI`
+- [Svix](https://www.svix.com/) - Webhook sending service and open-source server for delivering events to customers. ([Read more](/details/svix.md)) `Freemium` `Free Plan` `API`
+- [Swagger Editor](https://swagger.io/tools/swagger-editor/) - Browser editor for writing and validating OpenAPI definitions with live preview. ([Read more](/details/swagger-editor.md)) `Open Source` `API` `OpenAPI`
+- [Swagger UI](https://swagger.io/tools/swagger-ui/) - Renders interactive documentation from an OpenAPI definition in the browser. ([Read more](/details/swagger-ui.md)) `Open Source` `API` `OpenAPI` `Docs`
+- [SwaggerHub](https://swagger.io/tools/swaggerhub/) - Hosted platform for designing and managing OpenAPI definitions as a team. ([Read more](/details/swaggerhub.md)) `Freemium` `Free Plan` `API` `OpenAPI`
+- [Thunder Client](https://www.thunderclient.com/) - Lightweight REST client that runs inside VS Code. ([Read more](/details/thunder-client.md)) `Freemium` `Free Plan` `API`
+- [tRPC](https://trpc.io/) - Lets TypeScript teams build end-to-end typesafe APIs without a schema or code generation. ([Read more](/details/trpc.md)) `Open Source` `API` `TypeScript`
+- [Tyk](https://tyk.io/) - API management platform with an open-source gateway and optional managed service. ([Read more](/details/tyk.md)) `Freemium` `Free Plan` `API`
+- [Webhook.site](https://webhook.site/) - Gives each visitor a personal URL for inspecting incoming webhooks and HTTP requests. ([Read more](/details/webhook-site.md)) `Freemium` `Free Plan` `API`
+- [WireMock](https://www.wiremock.io/) - HTTP mocking tool for simulating APIs in tests and development. ([Read more](/details/wiremock.md)) `Open Source` `API` `Mocking`
+- [xh](https://github.com/ducaale/xh) - Fast Rust reimplementation of HTTPie for sending HTTP requests from the terminal. ([Read more](/details/xh.md)) `Open Source` `API` `CLI`
+- [Yaak](https://yaak.app/) - Desktop API client for REST, GraphQL, WebSocket and gRPC with Git-friendly storage. ([Read more](/details/yaak.md)) `Freemium` `Free Plan` `API`
+
+## CI/CD & Build
+
+- [act](https://nektosact.com/) - Runs GitHub Actions workflows locally in Docker containers. ([Read more](/details/act.md)) `Open Source`
+- [Apache Maven](https://maven.apache.org/) - Java project build and dependency management tool. ([Read more](/details/apache-maven.md)) `Open Source` `Build` `Java`
+- [Argo Workflows](https://argoproj.github.io/workflows/) - Container-native workflow engine for orchestrating jobs on Kubernetes. ([Read more](/details/argo-workflows.md)) `Open Source` `Kubernetes`
+- [AWS CodePipeline](https://aws.amazon.com/codepipeline/) - Managed delivery pipeline service on AWS. ([Read more](/details/aws-codepipeline.md)) `Paid` `CI/CD`
+- [Azure Pipelines](https://azure.microsoft.com/products/devops/pipelines) - Microsoft's cloud CI/CD service supporting any language and platform. ([Read more](/details/azure-pipelines.md)) `Freemium` `Free Plan` `CI/CD`
+- [Bamboo](https://www.atlassian.com/software/bamboo) - Atlassian's CI server that integrates with Jira and Bitbucket. ([Read more](/details/bamboo.md)) `Paid` `CI/CD`
+- [Bazel](https://bazel.build/) - Google's build and test tool for large multi-language repositories with remote caching. ([Read more](/details/bazel.md)) `Open Source` `Build` `Monorepo`
+- [Bitbucket Pipelines](https://www.atlassian.com/software/bitbucket/features/pipelines) - Built-in CI/CD for Bitbucket repositories configured in a YAML file. ([Read more](/details/bitbucket-pipelines.md)) `Freemium` `Free Plan` `CI/CD`
+- [Bitrise](https://bitrise.io/) - CI/CD platform specialized in mobile apps. ([Read more](/details/bitrise.md)) `Freemium` `Free Plan` `Mobile` `CI/CD`
+- [Blacksmith](https://www.blacksmith.sh/) - Faster GitHub Actions runners offered as a drop-in replacement. ([Read more](/details/blacksmith.md)) `Freemium` `Free Plan`
+- [Buck2](https://buck2.build/) - Meta's large-scale build system written in Rust. ([Read more](/details/buck2.md)) `Open Source` `Build` `Monorepo`
+- [Buildkite](https://buildkite.com/) - CI platform where builds run on agents you host while the control plane is managed. ([Read more](/details/buildkite.md)) `Paid` `CI/CD`
+- [Changesets](https://github.com/changesets/changesets) - Tool for managing versioning and changelogs in multi-package repositories. ([Read more](/details/changesets.md)) `Open Source`
+- [CircleCI](https://circleci.com/) - Hosted continuous integration platform with caching, parallelism and reusable config packages. ([Read more](/details/circleci.md)) `Freemium` `Free Plan` `CI/CD`
+- [CMake](https://cmake.org/) - Cross-platform build system generator for C and C++ projects. ([Read more](/details/cmake.md)) `Open Source` `Build`
+- [Codefresh](https://octopus.com/codefresh) - Kubernetes and Argo CD focused delivery product, acquired by Octopus Deploy in February 2024 and now offered under the Octopus brand. ([Read more](/details/codefresh.md)) `Freemium` `Free Plan` `CI/CD`
+- [Codemagic](https://codemagic.io/) - CI/CD service for mobile apps including Flutter and React Native. ([Read more](/details/codemagic.md)) `Freemium` `Free Plan` `Mobile` `CI/CD`
+- [Concourse CI](https://concourse-ci.org/) - Open-source automation system for continuous integration and delivery, with pipelines assembled from resources, jobs and tasks that run in containers. ([Read more](/details/concourse-ci.md)) `Open Source` `CI/CD`
+- [Dagger](https://dagger.io/) - Programmable engine for writing CI pipelines as code that run the same locally and in CI. ([Read more](/details/dagger.md)) `Open Source` `CI/CD`
+- [Depot](https://depot.dev/) - Hosted build service that speeds up Docker image builds and CI runners. ([Read more](/details/depot.md)) `Paid` `Containers`
+- [Drone](https://www.drone.io/) - Container-native CI platform configured with pipeline files in the repository. ([Read more](/details/drone.md)) `Open Source` `CI/CD` `Containers`
+- [Earthly](https://earthly.dev/) - Company behind the Earthfile build tool; its site now centers on Earthly Lunar, which enforces engineering standards on pull requests and deploy gates across repos. ([Read more](/details/earthly.md)) `Open Source` `Build` `Containers`
+- [Fastlane](https://fastlane.tools/) - Automates building, signing and releasing iOS and Android apps. ([Read more](/details/fastlane.md)) `Open Source` `Mobile`
+- [GitLab CI/CD](https://about.gitlab.com/solutions/continuous-integration/) - Pipeline system built into GitLab, defined in a YAML file in the repo. ([Read more](/details/gitlab-ci-cd.md)) `Freemium` `Free Plan` `CI/CD`
+- [Google Cloud Build](https://cloud.google.com/build) - Serverless build service on Google Cloud that runs containerized build steps. ([Read more](/details/google-cloud-build.md)) `Freemium` `Free Plan` `CI/CD`
+- [GoReleaser](https://goreleaser.com/) - Release automation that builds and publishes Go binaries and packages. ([Read more](/details/goreleaser.md)) `Freemium` `Free Plan`
+- [Gradle](https://gradle.org/) - Build automation tool for JVM, Android and native projects with incremental builds. ([Read more](/details/gradle.md)) `Open Source` `Build`
+- [Harness](https://www.harness.io/) - Software delivery platform covering CI, CD, feature flags and cloud costs. ([Read more](/details/harness.md)) `Freemium` `Free Plan` `CI/CD`
+- [Jenkins](https://www.jenkins.io/) - Extensible open-source automation server with a large plugin ecosystem. ([Read more](/details/jenkins.md)) `Open Source` `Self-Hosted` `CI/CD`
+- [Lerna](https://lerna.js.org/) - Tool for managing and publishing multiple packages from one JavaScript repository. ([Read more](/details/lerna.md)) `Open Source` `Monorepo`
+- [Make](https://www.gnu.org/software/make/) - Classic build automation tool that reads Makefiles to compile projects. ([Read more](/details/make.md)) `Open Source` `Build`
+- [Meson](https://mesonbuild.com/) - Fast build system with a simple syntax that produces Ninja files. ([Read more](/details/meson.md)) `Open Source` `Build`
+- [Moon](https://moonrepo.dev/) - Build system and repository management tool written in Rust. ([Read more](/details/moon.md)) `Open Source` `Monorepo`
+- [Namespace](https://namespace.so/) - Compute platform for fast CI runners, Docker builds and dev environments. ([Read more](/details/namespace.md)) `Paid`
+- [Ninja](https://ninja-build.org/) - Small build system focused on speed, usually driven by generators like CMake. ([Read more](/details/ninja.md)) `Open Source` `Build`
+- [Nx](https://nx.dev/) - Build system and monorepo toolkit with task caching and optional remote cache. ([Read more](/details/nx.md)) `Open Source` `Monorepo` `Build`
+- [Octopus Deploy](https://octopus.com/) - Release management and deployment automation server with a cloud edition. ([Read more](/details/octopus-deploy.md)) `Paid`
+- [Pants](https://www.pantsbuild.org/) - Scalable build system for monorepos with Python, Go, Java and more. ([Read more](/details/pants.md)) `Open Source` `Build` `Monorepo`
+- [release-please](https://github.com/googleapis/release-please) - Automates changelogs and releases from Conventional Commits through pull requests. ([Read more](/details/release-please.md)) `Open Source`
+- [Renovate](https://www.mend.io/renovate/) - Automated dependency update bot for many package managers and Git hosts. ([Read more](/details/renovate.md)) `Open Source`
+- [Rush](https://rushjs.io/) - Scalable monorepo manager for web projects, from Microsoft. ([Read more](/details/rush.md)) `Open Source` `Monorepo`
+- [semantic-release](https://semantic-release.gitbook.io/) - Automates version management and package publishing from commit messages. ([Read more](/details/semantic-release.md)) `Open Source`
+- [Semaphore](https://semaphore.io/) - CI/CD service with fast pipelines, monorepo support and open-source edition. ([Read more](/details/semaphore.md)) `Freemium` `Free Plan` `CI/CD`
+- [Spinnaker](https://spinnaker.io/) - Open-source continuous delivery platform for multi-cloud deployments. ([Read more](/details/spinnaker.md)) `Open Source`
+- [TeamCity](https://www.jetbrains.com/teamcity/) - JetBrains CI server with build chains, Kotlin DSL configuration and cloud or on-prem hosting. ([Read more](/details/teamcity.md)) `Freemium` `Free Plan` `CI/CD`
+- [Tekton](https://tekton.dev/) - Kubernetes-native framework for building CI/CD pipelines. ([Read more](/details/tekton.md)) `Open Source` `Kubernetes` `CI/CD`
+- [Travis CI](https://www.travis-ci.com/) - Hosted CI service that builds and tests projects from GitHub and other hosts. ([Read more](/details/travis-ci.md)) `Paid` `CI/CD`
+- [Turborepo](https://turborepo.dev/) - High-performance build system for JavaScript and TypeScript monorepos with caching. ([Read more](/details/turborepo.md)) `Open Source` `Monorepo` `Build`
+- [Woodpecker CI](https://woodpecker-ci.org/) - Community fork of Drone with lightweight container-based pipelines. ([Read more](/details/woodpecker-ci.md)) `Open Source` `Self-Hosted` `CI/CD`
+
+## Code Editors & IDEs
+
+- [Android Studio](https://developer.android.com/studio) - Google's official IDE for Android app development, built on IntelliJ. ([Read more](/details/android-studio.md)) `Free Plan` `Mobile`
+- [Apache NetBeans](https://netbeans.apache.org/) - Open-source IDE for Java, PHP and web development under the Apache Software Foundation. ([Read more](/details/apache-netbeans.md)) `Open Source` `Java`
+- [BBEdit](https://www.barebones.com/products/bbedit/) - Long-standing macOS text, HTML and code editor with strong search and replace tools and a free mode. ([Read more](/details/bbedit.md)) `Freemium` `Free Plan`
+- [CLion](https://www.jetbrains.com/clion/) - JetBrains cross-platform IDE for C and C++ built around CMake projects. ([Read more](/details/clion.md)) `Freemium` `Free Plan` `JetBrains`
+- [Code-server](https://coder.com/docs/code-server) - Runs VS Code on a remote machine and serves it in the browser. ([Read more](/details/code-server.md)) `Open Source` `Self-Hosted` `Browser`
+- [CodeSandbox](https://codesandbox.io/) - Browser-based development environment for prototyping and sharing web projects. ([Read more](/details/codesandbox.md)) `Freemium` `Free Plan`
+- [Compiler Explorer](https://godbolt.org/) - Online tool that shows the assembly produced by many compilers. ([Read more](/details/compiler-explorer.md)) `Open Source`
+- [Eclipse IDE](https://www.eclipse.org/ide/) - Long-running open-source IDE with a plugin system, popular for Java development. ([Read more](/details/eclipse-ide.md)) `Open Source` `Java`
+- [Eclipse Theia](https://theia-ide.org/) - Framework for building desktop and cloud IDEs using web technologies. ([Read more](/details/eclipse-theia.md)) `Open Source`
+- [GNU Emacs](https://www.gnu.org/software/emacs/) - Extensible editor with its own Lisp dialect that can act as an IDE, mail client and organizer. ([Read more](/details/gnu-emacs.md)) `Open Source`
+- [GoLand](https://www.jetbrains.com/go/) - JetBrains IDE for Go with refactoring, debugging and database tools built in. ([Read more](/details/goland.md)) `Paid` `JetBrains`
+- [Helix](https://helix-editor.com/) - Terminal modal editor with multiple selections and language server support out of the box. ([Read more](/details/helix.md)) `Open Source`
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/) - JetBrains IDE for Java and Kotlin with code intelligence, built-in tools and support for running AI agents inside the editor. ([Read more](/details/intellij-idea.md)) `Freemium` `Free Plan` `Java` `JetBrains`
+- [JupyterLab](https://jupyter.org/) - Web-based environment for notebooks, code and data with a modular interface. ([Read more](/details/jupyterlab.md)) `Open Source`
+- [Lapce](https://lap.dev/lapce/) - Native code editor written in Rust with a GPU-rendered UI and remote development. ([Read more](/details/lapce.md)) `Open Source`
+- [Marimo](https://marimo.io/) - Reactive Python notebook that stores notebooks as plain Python files. ([Read more](/details/marimo.md)) `Open Source` `Python`
+- [Neovim](https://neovim.io/) - Modernized fork of Vim with Lua scripting and an embedded terminal and LSP client. ([Read more](/details/neovim.md)) `Open Source`
+- [Notepad++](https://notepad-plus-plus.org/) - Free source code editor for Windows with syntax highlighting and plugin support. ([Read more](/details/notepad-plus-plus.md)) `Open Source`
+- [Nova](https://nova.app/) - Native macOS code editor from Panic with a built-in terminal and extension library. ([Read more](/details/nova.md)) `Paid`
+- [PhpStorm](https://www.jetbrains.com/phpstorm/) - JetBrains IDE for PHP with framework support, a debugger and database tooling. ([Read more](/details/phpstorm.md)) `Paid` `JetBrains`
+- [PlatformIO](https://platformio.org/) - Ecosystem for embedded development with a core CLI, library manager and IDE integrations. ([Read more](/details/platformio.md)) `Open Source`
+- [Positron](https://positron.posit.co/) - Posit's next-generation data science IDE built on the VS Code foundation. ([Read more](/details/positron.md)) `Open Source`
+- [PyCharm](https://www.jetbrains.com/pycharm/) - Python IDE from JetBrains with code analysis, debugger, notebooks support and a free tier. ([Read more](/details/pycharm.md)) `Freemium` `Free Plan` `Python` `JetBrains`
+- [Qt Creator](https://www.qt.io/product/development-tools) - Cross-platform IDE for Qt application development in C++ and QML. ([Read more](/details/qt-creator.md)) `Freemium` `Free Plan`
+- [Replit](https://replit.com/) - Browser-based development environment with hosting and an AI agent for building apps. ([Read more](/details/replit.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Rider](https://www.jetbrains.com/rider/) - JetBrains IDE for building .NET applications and games on Windows, macOS and Linux, with support for ASP.NET, MAUI, Blazor, Unity, Unreal Engine and Godot. ([Read more](/details/rider.md)) `Freemium` `Free Plan` `JetBrains`
+- [RStudio](https://posit.co/products/open-source/rstudio/) - IDE for the R language from Posit with console, plot and package panes. ([Read more](/details/rstudio.md)) `Open Source`
+- [RustRover](https://www.jetbrains.com/rust/) - JetBrains IDE for Rust with Cargo integration, debugger and code analysis. ([Read more](/details/rustrover.md)) `Freemium` `Free Plan` `JetBrains`
+- [Spyder](https://www.spyder-ide.org/) - Scientific Python IDE with variable explorer, profiler and IPython console. ([Read more](/details/spyder.md)) `Open Source` `Python`
+- [StackBlitz](https://stackblitz.com/) - Browser-based IDE running Node.js in the browser through WebContainers. ([Read more](/details/stackblitz.md)) `Freemium` `Free Plan`
+- [Sublime Text](https://www.sublimetext.com/) - Fast native text editor with multiple selections and a command palette, sold with a perpetual license. ([Read more](/details/sublime-text.md)) `Paid`
+- [Vim](https://www.vim.org/) - Modal text editor available on nearly every Unix system, extensible with plugins. ([Read more](/details/vim.md)) `Open Source`
+- [Visual Studio](https://visualstudio.microsoft.com/) - Microsoft's full IDE for .NET, C++ and other languages, with a free Community edition and paid Professional and Enterprise tiers. ([Read more](/details/visual-studio.md)) `Freemium` `Free Plan`
+- [Visual Studio Code](https://code.visualstudio.com/) - Cross-platform source code editor from Microsoft with built-in Git, debugging and a large extension marketplace. ([Read more](/details/visual-studio-code.md)) `Free Plan`
+- [VSCodium](https://vscodium.com/) - Community build of VS Code without Microsoft telemetry and branding. ([Read more](/details/vscodium.md)) `Open Source`
+- [WebStorm](https://www.jetbrains.com/webstorm/) - JetBrains IDE focused on JavaScript, TypeScript and frontend frameworks. ([Read more](/details/webstorm.md)) `Freemium` `Free Plan` `JavaScript` `JetBrains`
+- [Xcode](https://developer.apple.com/xcode/) - Apple's IDE for building apps for iOS, macOS, watchOS and visionOS. ([Read more](/details/xcode.md)) `Free Plan`
+- [Zed](https://zed.dev/) - High-performance editor written in Rust with built-in collaboration and AI features. ([Read more](/details/zed.md)) `Open Source`
+
+## Database Tools
+
+- [Adminer](https://www.adminer.org/) - Single-file database management tool for several database engines. ([Read more](/details/adminer.md)) `Open Source`
+- [Airbyte](https://airbyte.com/) - Open-source data integration platform with hundreds of connectors. ([Read more](/details/airbyte.md)) `Open Source`
+- [Alembic](https://alembic.sqlalchemy.org/) - Database migration tool for SQLAlchemy projects. ([Read more](/details/alembic.md)) `Open Source` `Python`
+- [Another Redis Desktop Manager](https://goanother.com/) - Fast desktop client for Redis. ([Read more](/details/another-redis-desktop-manager.md)) `Open Source`
+- [Apache Superset](https://superset.apache.org/) - Data exploration and visualization platform with SQL lab. ([Read more](/details/apache-superset.md)) `Open Source`
+- [Atlas](https://atlasgo.io/) - Schema-as-code tool for managing and migrating databases declaratively. ([Read more](/details/atlas.md)) `Freemium` `Free Plan`
+- [Beekeeper Studio](https://www.beekeeperstudio.io/) - Cross-platform SQL editor and database manager with a clean interface. ([Read more](/details/beekeeper-studio.md)) `Open Source`
+- [Bytebase](https://www.bytebase.com/) - Database governance platform covering schema migration, change review, data fixes and controlled query access on Postgres, MySQL, SQL Server, Oracle and other engines. ([Read more](/details/bytebase.md)) `Freemium` `Free Plan`
+- [ChartDB](https://chartdb.io/) - Open-source tool that visualizes a database schema from a single query. ([Read more](/details/chartdb.md)) `Open Source`
+- [Chroma](https://www.trychroma.com/) - Open-source embedding database for AI applications. ([Read more](/details/chroma.md)) `Open Source`
+- [ClickHouse](https://clickhouse.com/) - Column-oriented database for real-time analytics workloads. ([Read more](/details/clickhouse.md)) `Open Source`
+- [CockroachDB](https://www.cockroachlabs.com/) - Distributed SQL database with Postgres compatibility. ([Read more](/details/cockroachdb.md)) `Freemium` `Free Plan`
+- [DataGrip](https://www.jetbrains.com/datagrip/) - JetBrains IDE for databases with smart SQL completion and schema tools. ([Read more](/details/datagrip.md)) `Paid` `JetBrains`
+- [DataStax Astra DB](https://www.ibm.com/products/datastax) - Managed Cassandra-based database service from DataStax, now part of IBM. ([Read more](/details/datastax-astra-db.md)) `Freemium` `Free Plan`
+- [DB Browser for SQLite](https://sqlitebrowser.org/) - Visual tool for creating and editing SQLite databases. ([Read more](/details/db-browser-for-sqlite.md)) `Open Source`
+- [dbdiagram.io](https://dbdiagram.io/) - Web tool for drawing database diagrams from a text-based DSL. ([Read more](/details/dbdiagram-io.md)) `Freemium` `Free Plan`
+- [DBeaver](https://dbeaver.io/) - Universal database client supporting many SQL and NoSQL databases with a free community edition. ([Read more](/details/dbeaver.md)) `Open Source`
+- [DbGate](https://www.dbgate.io/) - Cross-platform database manager for SQL and NoSQL, available as desktop or web app. ([Read more](/details/dbgate.md)) `Open Source`
+- [dbmate](https://github.com/amacneil/dbmate) - Lightweight, framework-agnostic database migration tool. ([Read more](/details/dbmate.md)) `Open Source`
+- [dbt](https://www.getdbt.com/) - Analytics engineering tool for transforming data in a warehouse with SQL. ([Read more](/details/dbt.md)) `Freemium` `Free Plan`
+- [Directus](https://directus.com/) - Open-source data platform that wraps any SQL database with an API and admin app. ([Read more](/details/directus.md)) `Open Source`
+- [DrawSQL](https://drawsql.app/) - Online tool for designing and sharing database schema diagrams. ([Read more](/details/drawsql.md)) `Freemium` `Free Plan`
+- [Drizzle ORM](https://orm.drizzle.team/) - TypeScript ORM with SQL-like syntax and a migration kit and studio. ([Read more](/details/drizzle-orm.md)) `Open Source` `TypeScript`
+- [DuckDB](https://duckdb.org/) - In-process analytical SQL database that reads files such as Parquet and CSV. ([Read more](/details/duckdb.md)) `Open Source`
+- [Elasticvue](https://elasticvue.com/) - GUI for Elasticsearch and OpenSearch clusters in browser and desktop. ([Read more](/details/elasticvue.md)) `Open Source`
+- [Flyway](https://www.red-gate.com/products/flyway/community/) - Version-based database migration tool from Redgate. ([Read more](/details/flyway.md)) `Freemium` `Free Plan`
+- [golang-migrate](https://github.com/golang-migrate/migrate) - Database migration CLI and library written in Go. ([Read more](/details/golang-migrate.md)) `Open Source`
+- [Harlequin](https://harlequin.sh/) - Terminal-based SQL IDE for working with several databases. ([Read more](/details/harlequin.md)) `Open Source`
+- [InfluxDB](https://www.influxdata.com/) - Time-series database for metrics, events and real-time analytics. ([Read more](/details/influxdb.md)) `Freemium` `Free Plan`
+- [Kibana](https://www.elastic.co/kibana) - Visualization and management UI for Elasticsearch. ([Read more](/details/kibana.md)) `Freemium` `Free Plan`
+- [Kysely](https://kysely.dev/) - Type-safe TypeScript SQL query builder. ([Read more](/details/kysely.md)) `Open Source` `TypeScript`
+- [Liquibase](https://www.liquibase.com/) - Database change governance platform for automated, auditable schema changes across many databases and CI/CD pipelines, with an open-source core. ([Read more](/details/liquibase.md)) `Freemium` `Free Plan`
+- [litecli](https://litecli.com/) - SQLite command-line client with auto-completion. ([Read more](/details/litecli.md)) `Open Source` `CLI`
+- [Litestream](https://litestream.io/) - Streams SQLite changes to object storage for continuous backups. ([Read more](/details/litestream.md)) `Open Source`
+- [Metabase](https://www.metabase.com/) - Open-source business intelligence tool for asking questions of data without SQL. ([Read more](/details/metabase.md)) `Open Source`
+- [Milvus](https://milvus.io/) - Open-source vector database built for similarity search at scale. ([Read more](/details/milvus.md)) `Open Source`
+- [Mockaroo](https://www.mockaroo.com/) - Web tool for generating realistic test data sets in many formats. ([Read more](/details/mockaroo.md)) `Freemium` `Free Plan`
+- [MongoDB Compass](https://www.mongodb.com/products/tools/compass) - Official GUI for exploring and querying MongoDB data. ([Read more](/details/mongodb-compass.md)) `Free Plan`
+- [mycli](https://www.mycli.net/) - MySQL command-line client with auto-completion and syntax highlighting. ([Read more](/details/mycli.md)) `Open Source` `CLI`
+- [MySQL Workbench](https://www.mysql.com/products/workbench/) - Visual design and administration tool for MySQL. ([Read more](/details/mysql-workbench.md)) `Free Plan`
+- [Neon](https://neon.com/) - Serverless, branchable Postgres platform that also bundles authentication, functions, file storage and an AI gateway for app backends. ([Read more](/details/neon.md)) `Freemium` `Free Plan`
+- [NocoDB](https://nocodb.com/) - Open-source Airtable alternative that turns databases into spreadsheets. ([Read more](/details/nocodb.md)) `Open Source`
+- [pgAdmin](https://www.pgadmin.org/) - Official administration and development platform for PostgreSQL. ([Read more](/details/pgadmin.md)) `Open Source`
+- [pgBackRest](https://pgbackrest.org/) - Reliable backup and restore tool for PostgreSQL. ([Read more](/details/pgbackrest.md)) `Open Source`
+- [PgBouncer](https://www.pgbouncer.org/) - Lightweight connection pooler for PostgreSQL. ([Read more](/details/pgbouncer.md)) `Open Source`
+- [pgcli](https://www.pgcli.com/) - Postgres command-line client with auto-completion and syntax highlighting. ([Read more](/details/pgcli.md)) `Open Source` `CLI`
+- [pgvector](https://github.com/pgvector/pgvector) - Postgres extension for vector similarity search. ([Read more](/details/pgvector.md)) `Open Source`
+- [phpMyAdmin](https://www.phpmyadmin.net/) - Web-based administration tool for MySQL and MariaDB written in PHP. ([Read more](/details/phpmyadmin.md)) `Open Source`
+- [Pinecone](https://www.pinecone.io/) - Managed vector database for search and retrieval applications. ([Read more](/details/pinecone.md)) `Freemium` `Free Plan`
+- [PlanetScale](https://planetscale.com/) - Managed cloud database hosting for Vitess (MySQL), Neki and Postgres. ([Read more](/details/planetscale.md)) `Paid`
+- [PocketBase](https://pocketbase.io/) - Single-file backend with SQLite, auth and an admin UI. ([Read more](/details/pocketbase.md)) `Open Source`
+- [Postico](https://eggerapps.at/postico2/) - Native macOS PostgreSQL client. ([Read more](/details/postico.md)) `Paid`
+- [Prisma](https://www.prisma.io/) - TypeScript data toolkit from Prisma: the Prisma ORM, the Prisma Postgres database and Prisma Compute for hosting TypeScript apps next to it. ([Read more](/details/prisma.md)) `Open Source` `TypeScript`
+- [Qdrant](https://qdrant.tech/) - Vector database and similarity search engine written in Rust. ([Read more](/details/qdrant.md)) `Open Source`
+- [Redash](https://redash.io/) - Open-source tool to query data sources and share dashboards. ([Read more](/details/redash.md)) `Open Source`
+- [Redgate SQL Toolbelt](https://www.red-gate.com/products/sql-toolbelt-essentials/) - Bundle of SQL Server tools for database design, coding with AI help, source control, testing and deployment. ([Read more](/details/redgate-sql-toolbelt.md)) `Paid`
+- [RedisInsight](https://redis.io/insight/) - Official GUI for visualizing and debugging Redis data. ([Read more](/details/redisinsight.md)) `Free Plan`
+- [SchemaSpy](https://schemaspy.org/) - Generates documentation and ER diagrams from an existing database schema. ([Read more](/details/schemaspy.md)) `Open Source`
+- [Sequel Ace](https://sequel-ace.com/) - Mac database tool for MySQL and MariaDB, successor to Sequel Pro. ([Read more](/details/sequel-ace.md)) `Open Source`
+- [Sequelize](https://sequelize.org/) - Promise-based ORM for Node.js supporting several SQL dialects. ([Read more](/details/sequelize.md)) `Open Source`
+- [SQLAlchemy](https://www.sqlalchemy.org/) - Python SQL toolkit and ORM. ([Read more](/details/sqlalchemy.md)) `Open Source` `Python`
+- [SQLFluff](https://sqlfluff.com/) - Linter and auto-formatter for SQL with dialect support. ([Read more](/details/sqlfluff.md)) `Open Source`
+- [SQLite](https://www.sqlite.org/) - Small embedded SQL database engine used in countless applications. ([Read more](/details/sqlite.md)) `Open Source`
+- [Supabase](https://supabase.com/) - Postgres-based backend platform with auth, storage, realtime and edge functions. ([Read more](/details/supabase.md)) `Freemium` `Free Plan`
+- [TablePlus](https://tableplus.com/) - Native database management GUI for relational and some NoSQL databases. ([Read more](/details/tableplus.md)) `Freemium` `Free Plan`
+- [Turso](https://turso.tech/) - Managed distributed SQLite database based on libSQL. ([Read more](/details/turso.md)) `Freemium` `Free Plan`
+- [TypeORM](https://typeorm.io/) - ORM for TypeScript and JavaScript supporting many SQL databases. ([Read more](/details/typeorm.md)) `Open Source` `TypeScript`
+- [usql](https://github.com/xo/usql) - One terminal client for connecting to and querying many different SQL databases. ([Read more](/details/usql.md)) `Open Source` `CLI`
+- [Weaviate](https://weaviate.io/) - Open-source vector database with hybrid search. ([Read more](/details/weaviate.md)) `Open Source`
+
+## Design-to-Code & Frontend Tools
+
+- [Anima](https://www.animaapp.com/) - Converts designs from Figma and other tools into React, HTML and Vue code. ([Read more](/details/anima.md)) `Freemium` `Free Plan`
+- [Ark UI](https://ark-ui.com/) - Headless component library that supports several frameworks. ([Read more](/details/ark-ui.md)) `Open Source`
+- [Astro](https://astro.build/) - Web framework for content-driven sites with islands architecture. ([Read more](/details/astro.md)) `Open Source`
+- [Bit](https://bit.dev/) - Platform for building and sharing composable components. ([Read more](/details/bit.md)) `Freemium` `Free Plan`
+- [Builder.io](https://www.builder.io/) - Platform where engineers, designers and product teams work together on one codebase, with AI agents assisting. Evolved from a visual development and headless CMS tool. ([Read more](/details/builder-io.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Capacitor](https://capacitorjs.com/) - Runtime for building native iOS and Android apps with web code. ([Read more](/details/capacitor.md)) `Open Source` `Mobile`
+- [CyberChef](https://gchq.github.io/CyberChef/) - Web app for data encoding, decoding and analysis operations. ([Read more](/details/cyberchef.md)) `Open Source`
+- [EAS](https://expo.dev/eas) - Expo Application Services for building, submitting and updating mobile apps. ([Read more](/details/eas.md)) `Freemium` `Free Plan` `Mobile`
+- [Electron](https://www.electronjs.org/) - Framework for cross-platform desktop apps with web technologies. ([Read more](/details/electron.md)) `Open Source`
+- [esbuild](https://esbuild.github.io/) - Extremely fast JavaScript and TypeScript bundler and minifier written in Go. ([Read more](/details/esbuild.md)) `Open Source` `Bundler`
+- [Expo](https://expo.dev/) - Framework and services for building React Native apps. ([Read more](/details/expo.md)) `Freemium` `Free Plan` `Mobile`
+- [Figma](https://www.figma.com/) - Collaborative interface design tool with a Dev Mode for inspecting and handing off to code. ([Read more](/details/figma.md)) `Freemium` `Free Plan`
+- [Flutter](https://flutter.dev/) - Google's toolkit for building apps for mobile, web and desktop from one codebase. ([Read more](/details/flutter.md)) `Open Source` `Mobile`
+- [Framer](https://www.framer.com/) - Design and publishing tool that builds responsive websites visually. ([Read more](/details/framer.md)) `Freemium` `Free Plan`
+- [Headless UI](https://headlessui.com/) - Unstyled accessible UI components designed to work with Tailwind. ([Read more](/details/headless-ui.md)) `Open Source`
+- [Histoire](https://histoire.dev/) - Story-based development tool for Vue and Svelte components. ([Read more](/details/histoire.md)) `Open Source`
+- [Ionic](https://ionicframework.com/) - Toolkit for building cross-platform mobile and web apps. ([Read more](/details/ionic.md)) `Open Source` `Mobile`
+- [Ladle](https://ladle.dev/) - Fast alternative to Storybook for developing React components. ([Read more](/details/ladle.md)) `Open Source`
+- [Locofy](https://www.locofy.ai/) - Converts Figma and Penpot designs into frontend code for frameworks such as React, Vue, Angular, Flutter and Next.js, with cloud or on-premise deployment. ([Read more](/details/locofy.md)) `Freemium` `Free Plan`
+- [Next.js](https://nextjs.org/) - React framework for full-stack web apps from Vercel. ([Read more](/details/next-js.md)) `Open Source`
+- [Nuxt](https://nuxt.com/) - Vue framework for full-stack web applications. ([Read more](/details/nuxt.md)) `Open Source`
+- [Onlook](https://onlook.com/) - Open-source visual editor for React apps that writes changes back to code. ([Read more](/details/onlook.md)) `Open Source` `AI-Powered`
+- [Parcel](https://parceljs.org/) - Zero-configuration web application bundler. ([Read more](/details/parcel.md)) `Open Source` `Bundler`
+- [Penpot](https://penpot.app/) - Open-source design and prototyping tool that uses SVG and CSS. ([Read more](/details/penpot.md)) `Open Source` `Self-Hosted`
+- [Plasmic](https://www.plasmic.app/) - Visual builder that works with your own codebase and components. ([Read more](/details/plasmic.md)) `Freemium` `Free Plan`
+- [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible UI primitives for React. ([Read more](/details/radix-ui.md)) `Open Source`
+- [Regex101](https://regex101.com/) - Online regex tester and debugger with explanations. ([Read more](/details/regex101.md)) `Free Plan`
+- [RegExr](https://regexr.com/) - Online tool for learning and testing regular expressions. ([Read more](/details/regexr.md)) `Free Plan`
+- [Remix](https://remix.run/) - Full-stack web framework for building server-rendered web applications. ([Read more](/details/remix.md)) `Open Source`
+- [Retool](https://retool.com/) - Platform for building internal tools on top of databases and APIs. ([Read more](/details/retool.md)) `Freemium` `Free Plan`
+- [Rolldown](https://rolldown.rs/) - Rust bundler designed as a Rollup-compatible engine for Vite. ([Read more](/details/rolldown.md)) `Open Source` `Bundler`
+- [Rollup](https://rollupjs.org/) - Module bundler for JavaScript that produces compact ES module builds. ([Read more](/details/rollup.md)) `Open Source` `Bundler`
+- [Rspack](https://rspack.rs/) - Rust-based bundler with webpack-compatible API and fast builds. ([Read more](/details/rspack.md)) `Open Source` `Bundler`
+- [shadcn/ui](https://ui.shadcn.com/) - Collection of copy-and-paste components built on Radix and Tailwind. ([Read more](/details/shadcn-ui.md)) `Open Source`
+- [Sketch](https://www.sketch.com/) - Native macOS vector design tool for interfaces. ([Read more](/details/sketch.md)) `Paid`
+- [Storybook](https://storybook.js.org/) - Workshop for building and testing UI components in isolation. ([Read more](/details/storybook.md)) `Open Source`
+- [Subframe](https://www.subframe.com/) - Visual UI editor that exports React and Tailwind components. ([Read more](/details/subframe.md)) `Freemium` `Free Plan`
+- [SvelteKit](https://svelte.dev/docs/kit) - Application framework for Svelte with routing and server rendering. ([Read more](/details/sveltekit.md)) `Open Source`
+- [SWC](https://swc.rs/) - Rust-based compiler for JavaScript and TypeScript used for transpiling and bundling. ([Read more](/details/swc.md)) `Open Source`
+- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework for building custom designs. ([Read more](/details/tailwind-css.md)) `Open Source`
+- [Tauri](https://tauri.app/) - Framework for building small desktop and mobile apps with a web frontend. ([Read more](/details/tauri.md)) `Open Source`
+- [TeleportHQ](https://teleporthq.io/) - Low-code platform for building and exporting frontend projects. ([Read more](/details/teleporthq.md)) `Freemium` `Free Plan`
+- [tsup](https://tsup.egoist.dev/) - Bundles TypeScript libraries with zero config using esbuild. ([Read more](/details/tsup.md)) `Open Source` `Bundler` `TypeScript`
+- [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript with a compiler and language service. ([Read more](/details/typescript.md)) `Open Source`
+- [v0](https://v0.app/) - Vercel's generative tool that produces React and Tailwind UI code from prompts. ([Read more](/details/v0.md)) `Freemium` `Free Plan` `AI-Powered`
+- [Vite](https://vite.dev/) - Frontend build tool with a fast dev server and Rollup-based production builds. ([Read more](/details/vite.md)) `Open Source` `Bundler`
+- [Webflow](https://webflow.com/) - Visual builder that generates clean HTML, CSS and JavaScript for sites. ([Read more](/details/webflow.md)) `Freemium` `Free Plan`
+- [Webpack](https://webpack.js.org/) - Static module bundler for JavaScript applications. ([Read more](/details/webpack.md)) `Open Source` `Bundler`
+- [Zeplin](https://zeplin.io/) - Handoff tool that connects designers and developers with specs and assets. ([Read more](/details/zeplin.md)) `Freemium` `Free Plan`
+
+## Documentation
+
+- [Backstage](https://backstage.io/) - Open-source framework for building developer portals, started at Spotify. ([Read more](/details/backstage.md)) `Open Source`
+- [BookStack](https://www.bookstackapp.com/) - Self-hosted wiki platform that organizes content into books and chapters. ([Read more](/details/bookstack.md)) `Open Source` `Self-Hosted`
+- [Context7](https://context7.com/) - Service that provides up-to-date library documentation to AI coding assistants. ([Read more](/details/context7.md)) `Freemium` `Free Plan` `AI-Powered` `Docs`
+- [D2](https://d2lang.com/) - Declarative language that turns text into diagrams. ([Read more](/details/d2.md)) `Open Source`
+- [DeepWiki](https://deepwiki.com/) - AI-generated documentation and chat for public GitHub repositories. ([Read more](/details/deepwiki.md)) `Free Plan` `AI-Powered` `Docs`
+- [DevDocs](https://devdocs.io/) - Fast offline-capable API documentation browser combining many docs. ([Read more](/details/devdocs.md)) `Open Source`
+- [Docmost](https://docmost.com/) - Open-source collaborative wiki and documentation software. ([Read more](/details/docmost.md)) `Open Source`
+- [Docusaurus](https://docusaurus.io/) - Static site generator for documentation sites built with React and MDX. ([Read more](/details/docusaurus.md)) `Open Source`
+- [Dosu](https://dosu.dev/) - Platform that spots where coding agents get stuck, writes runbooks for them and makes changes so they can work with less supervision. ([Read more](/details/dosu.md)) `Freemium` `Free Plan` `AI-Powered` `Docs`
+- [Doxygen](https://www.doxygen.nl/) - Generates documentation from annotated C++ and other source code. ([Read more](/details/doxygen.md)) `Open Source`
+- [draw.io](https://www.drawio.com/) - Free diagramming tool for flowcharts and architecture diagrams, also called diagrams.net. ([Read more](/details/draw-io.md)) `Open Source`
+- [Eleventy](https://www.11ty.dev/) - Simple static site generator written in JavaScript. ([Read more](/details/eleventy.md)) `Open Source`
+- [Excalidraw](https://excalidraw.com/) - Virtual whiteboard for sketching hand-drawn style diagrams. ([Read more](/details/excalidraw.md)) `Open Source`
+- [GitBook](https://www.gitbook.com/) - Documentation platform with Git sync and a web editor. ([Read more](/details/gitbook.md)) `Freemium` `Free Plan`
+- [Hugo](https://gohugo.io/) - Fast static site generator written in Go. ([Read more](/details/hugo.md)) `Open Source`
+- [Jekyll](https://jekyllrb.com/) - Ruby-based static site generator used by GitHub Pages. ([Read more](/details/jekyll.md)) `Open Source`
+- [JSDoc](https://jsdoc.app/) - API documentation generator for JavaScript. ([Read more](/details/jsdoc.md)) `Open Source` `JavaScript`
+- [Lychee](https://lychee.cli.rs/) - Fast link checker for Markdown, HTML and other files. ([Read more](/details/lychee.md)) `Open Source`
+- [markdownlint](https://github.com/DavidAnson/markdownlint) - Style checker and linter for Markdown files. ([Read more](/details/markdownlint.md)) `Open Source`
+- [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) - Theme and toolkit for MkDocs documentation sites. The project site says it reaches end of life in May 2027. ([Read more](/details/material-for-mkdocs.md)) `Open Source`
+- [mdBook](https://rust-lang.github.io/mdBook/) - Creates books from Markdown files, used by Rust documentation. ([Read more](/details/mdbook.md)) `Open Source`
+- [Mermaid](https://mermaid.js.org/) - Generates diagrams from text definitions in Markdown-like syntax. ([Read more](/details/mermaid.md)) `Open Source`
+- [Mintlify](https://mintlify.com/docs) - Documentation platform for developer docs with MDX and API playgrounds. ([Read more](/details/mintlify.md)) `Freemium` `Free Plan`
+- [MkDocs](https://www.mkdocs.org/) - Static site generator for project documentation written in Markdown. ([Read more](/details/mkdocs.md)) `Open Source`
+- [Nextra](https://nextra.site/) - Next.js-based framework for documentation and content sites. ([Read more](/details/nextra.md)) `Open Source`
+- [Outline](https://www.getoutline.com/) - Team knowledge base with Markdown editing that can be self-hosted. ([Read more](/details/outline.md)) `Open Source` `Self-Hosted`
+- [PlantUML](https://plantuml.com/) - Creates UML diagrams from a plain text language. ([Read more](/details/plantuml.md)) `Open Source`
+- [Read the Docs](https://about.readthedocs.com/) - Hosts and builds documentation from Git repositories. ([Read more](/details/read-the-docs.md)) `Freemium` `Free Plan` `Hosting`
+- [ReadMe](https://readme.com/) - Developer hub for API documentation with usage analytics. ([Read more](/details/readme.md)) `Freemium` `Free Plan`
+- [rustdoc](https://doc.rust-lang.org/rustdoc/) - Documentation generator that ships with the Rust toolchain. ([Read more](/details/rustdoc.md)) `Open Source`
+- [Sourcegraph](https://sourcegraph.com/) - Code search and context platform that gives developers and AI agents a view across large codebases. ([Read more](/details/sourcegraph.md)) `Freemium` `Free Plan`
+- [Sphinx](https://www.sphinx-doc.org/) - Documentation generator that originated in the Python community. ([Read more](/details/sphinx.md)) `Open Source` `Python`
+- [Starlight](https://starlight.astro.build/) - Documentation theme and framework built on Astro. ([Read more](/details/starlight.md)) `Open Source`
+- [Structurizr](https://structurizr.com/) - Tooling for C4 model software architecture diagrams as code. ([Read more](/details/structurizr.md)) `Freemium` `Free Plan`
+- [Swimm](https://swimm.io/) - Service for modernizing legacy systems: the team builds what is needed on top of the existing system and hands over a foundation that coding agents can keep working with. ([Read more](/details/swimm.md)) `Freemium` `Free Plan`
+- [TypeDoc](https://typedoc.org/) - Documentation generator for TypeScript projects. ([Read more](/details/typedoc.md)) `Open Source` `TypeScript`
+- [Vale](https://vale.sh/) - Command-line linter that enforces style rules in prose. ([Read more](/details/vale.md)) `Open Source`
+- [VitePress](https://vitepress.dev/) - Vite-powered static site generator for documentation. ([Read more](/details/vitepress.md)) `Open Source`
+- [Wiki.js](https://js.wiki/) - Open-source wiki engine built on Node.js. ([Read more](/details/wiki-js.md)) `Open Source`
+
+## Infrastructure & DevOps
+
+- [Ansible](https://www.redhat.com/en/ansible-collaborative) - Agentless automation tool for configuration and application deployment. ([Read more](/details/ansible.md)) `Open Source`
+- [Apache Airflow](https://airflow.apache.org/) - Platform for authoring and scheduling workflows as code. ([Read more](/details/apache-airflow.md)) `Open Source`
+- [Apache Kafka](https://kafka.apache.org/) - Distributed event streaming platform. ([Read more](/details/apache-kafka.md)) `Open Source`
+- [Appwrite](https://appwrite.io/) - Open-source backend platform with databases, auth, storage and functions. ([Read more](/details/appwrite.md)) `Open Source`
+- [Argo CD](https://argo-cd.readthedocs.io/) - Declarative GitOps continuous delivery tool for Kubernetes. ([Read more](/details/argo-cd.md)) `Open Source` `Kubernetes`
+- [Atlantis](https://www.runatlantis.io/) - Runs Terraform workflows through pull request comments. ([Read more](/details/atlantis.md)) `Open Source` `IaC` `Automation`
+- [AWS CDK](https://aws.amazon.com/cdk/) - Framework for defining AWS infrastructure in programming languages. ([Read more](/details/aws-cdk.md)) `Open Source` `IaC`
+- [AWS CLI](https://aws.amazon.com/cli/) - Unified command-line tool for managing Amazon Web Services. ([Read more](/details/aws-cli.md)) `Open Source` `CLI`
+- [AWS SAM](https://aws.amazon.com/serverless/sam/) - Toolkit for building serverless applications on AWS. ([Read more](/details/aws-sam.md)) `Open Source`
+- [Azure CLI](https://learn.microsoft.com/cli/azure/) - Microsoft's cross-platform CLI for creating and administering Azure resources, usable interactively or from automation scripts. ([Read more](/details/azure-cli.md)) `Open Source` `CLI`
+- [Caddy](https://caddyserver.com/) - Open-source web server written in Go that obtains and renews HTTPS certificates on its own. ([Read more](/details/caddy.md)) `Open Source`
+- [CapRover](https://caprover.com/) - Self-hosted app platform built on Docker and Nginx. ([Read more](/details/caprover.md)) `Open Source` `Self-Hosted`
+- [cert-manager](https://cert-manager.io/) - Automates certificate management inside Kubernetes. ([Read more](/details/cert-manager.md)) `Open Source` `Kubernetes`
+- [Chef](https://www.chef.io/) - Configuration management and infrastructure automation platform. ([Read more](/details/chef.md)) `Paid`
+- [Cilium](https://cilium.io/) - eBPF-based networking, observability and security for Kubernetes. ([Read more](/details/cilium.md)) `Open Source`
+- [Cloudflare Pages](https://www.cloudflare.com/products/pages/) - Cloudflare's hosting for frontend sites with Git deployments. ([Read more](/details/cloudflare-pages.md)) `Freemium` `Free Plan` `Hosting`
+- [Cloudflare Workers](https://www.cloudflare.com/products/workers/) - Serverless runtime on Cloudflare's network. ([Read more](/details/cloudflare-workers.md)) `Freemium` `Free Plan`
+- [Consul](https://developer.hashicorp.com/consul) - Service networking tool for discovery and configuration. ([Read more](/details/consul.md)) `Freemium` `Free Plan`
+- [Coolify](https://coolify.io/) - Self-hostable platform for deploying apps and databases on your servers. ([Read more](/details/coolify.md)) `Open Source` `Self-Hosted`
+- [Crossplane](https://www.crossplane.io/) - Kubernetes-based framework for building control planes for cloud resources. ([Read more](/details/crossplane.md)) `Open Source` `Kubernetes` `IaC`
+- [Dagster](https://dagster.io/) - Data orchestrator focused on assets and observability. ([Read more](/details/dagster.md)) `Open Source`
+- [DigitalOcean](https://www.digitalocean.com/) - Cloud provider with droplets, managed databases and an app platform. ([Read more](/details/digitalocean.md)) `Paid`
+- [Dokku](https://dokku.com/) - Docker-powered mini Heroku that you run on your own server. ([Read more](/details/dokku.md)) `Open Source` `Self-Hosted`
+- [Dokploy](https://dokploy.com/) - Self-hostable deployment platform for apps and databases. ([Read more](/details/dokploy.md)) `Open Source` `Self-Hosted`
+- [env0](https://www.envzero.com/) - Infrastructure as code automation and governance platform. ([Read more](/details/env0.md)) `Paid` `IaC` `Automation`
+- [Envoy](https://www.envoyproxy.io/) - Cloud-native edge and service proxy. ([Read more](/details/envoy.md)) `Open Source`
+- [Firebase](https://firebase.google.com/) - Google backend platform with databases, auth, hosting and analytics. ([Read more](/details/firebase.md)) `Freemium` `Free Plan`
+- [Flagsmith](https://www.flagsmith.com/) - Open-source feature flag and remote config service. ([Read more](/details/flagsmith.md)) `Open Source`
+- [Flux](https://fluxcd.io/) - GitOps toolkit that keeps Kubernetes clusters in sync with Git sources. ([Read more](/details/flux.md)) `Open Source` `Kubernetes`
+- [Fly.io](https://fly.io/) - Platform for running apps close to users on micro VMs. ([Read more](/details/fly-io.md)) `Freemium` `Free Plan` `Hosting`
+- [GrowthBook](https://www.growthbook.io/) - Open-source feature flagging and A/B testing platform. ([Read more](/details/growthbook.md)) `Open Source`
+- [HAProxy](https://www.haproxy.org/) - High-performance TCP and HTTP load balancer. ([Read more](/details/haproxy.md)) `Open Source`
+- [Headlamp](https://headlamp.dev/) - Extensible Kubernetes web UI and desktop app. ([Read more](/details/headlamp.md)) `Open Source` `Kubernetes`
+- [Helm](https://helm.sh/) - Package manager for Kubernetes charts. ([Read more](/details/helm.md)) `Open Source` `Kubernetes`
+- [Heroku](https://www.heroku.com/) - Platform as a service for deploying apps with buildpacks and add-ons. ([Read more](/details/heroku.md)) `Paid`
+- [Hetzner Cloud](https://www.hetzner.com/cloud/) - European cloud provider offering virtual servers and storage. ([Read more](/details/hetzner-cloud.md)) `Paid`
+- [Infracost](https://www.infracost.io/) - Shows cloud cost estimates for infrastructure changes in pull requests. ([Read more](/details/infracost.md)) `Freemium` `Free Plan`
+- [Inngest](https://www.inngest.com/) - Event-driven durable workflow engine for background jobs. ([Read more](/details/inngest.md)) `Open Source`
+- [Istio](https://istio.io/) - Open-source service mesh for connecting and securing services. ([Read more](/details/istio.md)) `Open Source`
+- [k3s](https://k3s.io/) - Lightweight certified Kubernetes distribution. ([Read more](/details/k3s.md)) `Open Source` `Kubernetes`
+- [k9s](https://k9scli.io/) - Terminal UI for navigating and managing Kubernetes clusters. ([Read more](/details/k9s.md)) `Open Source` `Kubernetes`
+- [Kamal](https://kamal-deploy.org/) - Deploys containerized apps to servers over SSH with zero downtime. ([Read more](/details/kamal.md)) `Open Source`
+- [Karpenter](https://karpenter.sh/) - Node provisioning and autoscaling for Kubernetes clusters. ([Read more](/details/karpenter.md)) `Open Source` `Kubernetes`
+- [KEDA](https://keda.sh/) - Event-driven autoscaler for Kubernetes workloads. ([Read more](/details/keda.md)) `Open Source` `Kubernetes`
+- [Koyeb](https://www.koyeb.com/) - Cloud platform for deploying APIs, inference workloads and databases on GPUs and CPUs, with deployment across many regions. ([Read more](/details/koyeb.md)) `Freemium` `Free Plan`
+- [kubectl](https://kubernetes.io/docs/reference/kubectl/) - Official command-line tool for talking to Kubernetes clusters. ([Read more](/details/kubectl.md)) `Open Source` `Kubernetes`
+- [kubectx](https://github.com/ahmetb/kubectx) - Switches between Kubernetes contexts and namespaces faster. ([Read more](/details/kubectx.md)) `Open Source` `Kubernetes`
+- [Kubernetes](https://kubernetes.io/) - Container orchestration system for automating deployment and scaling. ([Read more](/details/kubernetes.md)) `Open Source`
+- [Kustomize](https://kustomize.io/) - Customizes Kubernetes configuration without templates. ([Read more](/details/kustomize.md)) `Open Source` `Kubernetes`
+- [Kyverno](https://kyverno.io/) - Policy engine designed for Kubernetes. ([Read more](/details/kyverno.md)) `Open Source` `Kubernetes`
+- [LaunchDarkly](https://launchdarkly.com/) - Feature management platform for controlled rollouts. ([Read more](/details/launchdarkly.md)) `Paid`
+- [Lazydocker](https://github.com/jesseduffield/lazydocker) - Terminal UI for managing Docker and Docker Compose. ([Read more](/details/lazydocker.md)) `Open Source`
+- [Lens](https://lenshq.io/) - Desktop IDE for managing Kubernetes clusters. ([Read more](/details/lens.md)) `Freemium` `Free Plan` `Kubernetes`
+- [Linkerd](https://linkerd.io/) - Lightweight service mesh for Kubernetes. ([Read more](/details/linkerd.md)) `Open Source`
+- [MinIO](https://min.io/) - S3-compatible object storage you can run locally or in production. ([Read more](/details/minio.md)) `Open Source`
+- [n8n](https://n8n.io/) - Workflow automation tool with a visual editor and self-hosting. ([Read more](/details/n8n.md)) `Open Source` `Automation`
+- [NATS](https://nats.io/) - Lightweight messaging system for cloud native apps. ([Read more](/details/nats.md)) `Open Source`
+- [Netlify](https://www.netlify.com/) - Platform for building and deploying web projects with serverless functions. ([Read more](/details/netlify.md)) `Freemium` `Free Plan` `Hosting`
+- [Nginx](https://nginx.org/) - Web server, reverse proxy and load balancer. ([Read more](/details/nginx.md)) `Open Source`
+- [Nginx Proxy Manager](https://nginxproxymanager.com/) - Web UI for managing Nginx proxy hosts and SSL certificates. ([Read more](/details/nginx-proxy-manager.md)) `Open Source`
+- [Nomad](https://developer.hashicorp.com/nomad) - Workload orchestrator for containers and non-container apps. ([Read more](/details/nomad.md)) `Freemium` `Free Plan`
+- [Northflank](https://northflank.com/) - Developer platform for deploying services, jobs and databases. ([Read more](/details/northflank.md)) `Freemium` `Free Plan`
+- [OpenFeature](https://openfeature.dev/) - Vendor-neutral open specification for feature flagging. ([Read more](/details/openfeature.md)) `Open Source`
+- [OpenTofu](https://opentofu.org/) - Community-driven open-source fork of Terraform under the Linux Foundation. ([Read more](/details/opentofu.md)) `Open Source` `IaC`
+- [Packer](https://developer.hashicorp.com/packer) - Builds machine images from one configuration for many platforms. ([Read more](/details/packer.md)) `Open Source`
+- [PM2](https://pm2.keymetrics.io/) - Production process manager for Node.js applications. ([Read more](/details/pm2.md)) `Open Source`
+- [Portainer](https://www.portainer.io/) - Management UI for Docker and Kubernetes environments. ([Read more](/details/portainer.md)) `Freemium` `Free Plan` `Containers`
+- [Prefect](https://www.prefect.io/) - Workflow orchestration framework for Python data pipelines. ([Read more](/details/prefect.md)) `Freemium` `Free Plan`
+- [Pulumi](https://www.pulumi.com/) - Infrastructure as code using general-purpose programming languages. ([Read more](/details/pulumi.md)) `Freemium` `Free Plan` `IaC`
+- [Puppet](https://www.puppet.com/) - Configuration management tool with declarative manifests. ([Read more](/details/puppet.md)) `Freemium` `Free Plan`
+- [RabbitMQ](https://www.rabbitmq.com/) - Open-source message broker. ([Read more](/details/rabbitmq.md)) `Open Source`
+- [Railway](https://railway.com/) - Infrastructure platform that deploys apps and databases from Git. ([Read more](/details/railway.md)) `Freemium` `Free Plan` `Hosting`
+- [Rancher](https://www.rancher.com/) - Multi-cluster Kubernetes management platform. ([Read more](/details/rancher.md)) `Open Source` `Kubernetes`
+- [Redpanda](https://www.redpanda.com/) - Kafka-compatible streaming data platform. ([Read more](/details/redpanda.md)) `Freemium` `Free Plan`
+- [Render](https://render.com/) - Cloud platform for web services, databases and static sites. ([Read more](/details/render.md)) `Freemium` `Free Plan` `Hosting`
+- [SaltStack](https://saltproject.io/) - Event-driven automation and configuration management engine. ([Read more](/details/saltstack.md)) `Open Source`
+- [Serverless Framework](https://www.serverless.com/) - Framework for building and deploying serverless apps. ([Read more](/details/serverless-framework.md)) `Freemium` `Free Plan`
+- [Spacelift](https://spacelift.io/) - Infrastructure orchestration platform for Terraform, OpenTofu and Ansible. ([Read more](/details/spacelift.md)) `Paid` `IaC` `Automation`
+- [SST](https://sst.dev/) - Framework for building full-stack apps on your own infrastructure. ([Read more](/details/sst.md)) `Open Source`
+- [Tailscale](https://tailscale.com/) - Mesh VPN built on WireGuard that connects devices and servers privately. ([Read more](/details/tailscale.md)) `Freemium` `Free Plan`
+- [Talos Linux](https://www.siderolabs.com/talos-linux) - Minimal, immutable operating system for running Kubernetes. ([Read more](/details/talos-linux.md)) `Open Source` `Kubernetes`
+- [Temporal](https://temporal.io/) - Durable execution platform for reliable workflows. ([Read more](/details/temporal.md)) `Open Source`
+- [Terraform](https://developer.hashicorp.com/terraform) - Infrastructure as code tool for provisioning cloud resources with declarative files. ([Read more](/details/terraform.md)) `Freemium` `Free Plan` `IaC`
+- [Terragrunt](https://terragrunt.com/) - Thin wrapper for Terraform and OpenTofu that keeps configs DRY. ([Read more](/details/terragrunt.md)) `Open Source` `IaC`
+- [Traefik](https://traefik.io/traefik/) - Cloud-native reverse proxy and load balancer that configures itself from service discovery. ([Read more](/details/traefik.md)) `Open Source` `Kubernetes`
+- [Trigger.dev](https://trigger.dev/) - Open-source platform for running background jobs and AI workflows. ([Read more](/details/trigger-dev.md)) `Open Source`
+- [Unleash](https://www.getunleash.io/) - Open-source feature management platform. ([Read more](/details/unleash.md)) `Open Source`
+- [Velero](https://velero.io/) - Backs up and restores Kubernetes cluster resources and volumes. ([Read more](/details/velero.md)) `Open Source` `Kubernetes`
+- [Vercel](https://vercel.com/) - Frontend cloud platform for deploying web apps with preview URLs. ([Read more](/details/vercel.md)) `Freemium` `Free Plan` `Hosting`
+- [Wrangler](https://developers.cloudflare.com/workers/wrangler/) - Command-line tool for building and deploying Cloudflare Workers. ([Read more](/details/wrangler.md)) `Open Source` `CLI`
+
+## Local Development & Environments
+
+- [asdf](https://asdf-vm.com/) - Extendable version manager for many languages and tools. ([Read more](/details/asdf.md)) `Open Source`
+- [Coder](https://coder.com/) - Self-hosted platform for provisioning remote development workspaces. ([Read more](/details/coder.md)) `Open Source`
+- [Colima](https://github.com/abiosoft/colima) - Command-line tool that starts Docker, containerd or Kubernetes runtimes inside a lightweight Linux VM on macOS and Linux, with little configuration. ([Read more](/details/colima.md)) `Open Source` `Containers`
+- [Daytona](https://www.daytona.io/) - Open-source infrastructure for development environments and AI sandboxes. ([Read more](/details/daytona.md)) `Open Source`
+- [DDEV](https://ddev.com/) - Docker-based local development environments for PHP and web projects. ([Read more](/details/ddev.md)) `Open Source`
+- [Dev Containers](https://containers.dev/) - Open specification for describing development environments as containers. ([Read more](/details/dev-containers.md)) `Open Source` `Containers`
+- [Devbox](https://www.jetify.com/devbox) - Creates isolated development shells powered by Nix with a simple JSON file. ([Read more](/details/devbox.md)) `Open Source`
+- [devenv](https://devenv.sh/) - Fast, declarative developer environments built on Nix. ([Read more](/details/devenv.md)) `Open Source`
+- [DevPod](https://devpod.sh/) - Client-only tool for creating reproducible dev environments on any backend. ([Read more](/details/devpod.md)) `Open Source`
+- [direnv](https://direnv.net/) - Loads and unloads environment variables when you enter a directory. ([Read more](/details/direnv.md)) `Open Source`
+- [Docker](https://www.docker.com/) - Platform for building, shipping and running containers, with Desktop and Hub products. ([Read more](/details/docker.md)) `Freemium` `Free Plan` `Containers`
+- [E2B](https://e2b.dev/) - Secure cloud sandboxes for running AI-generated code. ([Read more](/details/e2b.md)) `Open Source` `AI-Powered`
+- [fnm](https://github.com/Schniz/fnm) - Fast Node.js version manager written in Rust. ([Read more](/details/fnm.md)) `Open Source`
+- [Garden](https://docs.garden.io/) - Automation platform for development, testing and preview environments. ([Read more](/details/garden.md)) `Open Source` `Kubernetes`
+- [k3d](https://k3d.io/) - Runs k3s Kubernetes clusters in Docker. ([Read more](/details/k3d.md)) `Open Source` `Kubernetes`
+- [kind](https://kind.sigs.k8s.io/) - Runs local Kubernetes clusters using Docker containers as nodes. ([Read more](/details/kind.md)) `Open Source` `Kubernetes`
+- [Lando](https://lando.dev/) - Configurable local development environments built on Docker. ([Read more](/details/lando.md)) `Open Source`
+- [Laravel Herd](https://herd.laravel.com/) - Native PHP development environment for macOS and Windows. ([Read more](/details/laravel-herd.md)) `Freemium` `Free Plan`
+- [Laravel Sail](https://laravel.com/docs/sail) - Docker-based local development setup for Laravel. ([Read more](/details/laravel-sail.md)) `Open Source`
+- [Lima](https://lima-vm.io/) - Linux virtual machines on macOS with automatic file sharing and port forwarding. ([Read more](/details/lima.md)) `Open Source`
+- [LM Studio](https://lmstudio.ai/) - Desktop app for downloading and running local language models with a chat UI and local server. ([Read more](/details/lm-studio.md)) `Free Plan` `AI-Powered`
+- [Local](https://www.localwp.com/) - Local by Flywheel app for running WordPress sites on a local machine. ([Read more](/details/local.md)) `Free Plan`
+- [LocalStack](https://www.localstack.cloud/) - Emulates AWS cloud services locally for development and tests. ([Read more](/details/localstack.md)) `Freemium` `Free Plan`
+- [localtunnel](https://theboroer.github.io/localtunnel-www/) - Open-source tool for sharing a local web server on a public URL. ([Read more](/details/localtunnel.md)) `Open Source`
+- [minikube](https://minikube.sigs.k8s.io/) - Runs a local Kubernetes cluster for learning and development. ([Read more](/details/minikube.md)) `Open Source` `Kubernetes`
+- [Mise](https://mise.jdx.dev/) - Polyglot tool version manager, env var and task runner. ([Read more](/details/mise.md)) `Open Source`
+- [Multipass](https://canonical.com/multipass) - Quickly launches Ubuntu virtual machines from the command line. ([Read more](/details/multipass.md)) `Open Source`
+- [ngrok](https://ngrok.com/) - Exposes local services to the internet through secure tunnels with an API gateway layer. ([Read more](/details/ngrok.md)) `Freemium` `Free Plan`
+- [Nix](https://nixos.org/) - Package manager and build system for reproducible environments and builds. ([Read more](/details/nix.md)) `Open Source`
+- [nvm](https://github.com/nvm-sh/nvm) - Version manager for Node.js. ([Read more](/details/nvm.md)) `Open Source`
+- [Ollama](https://ollama.com/) - Runs open large language models locally and exposes them through a CLI and local API. ([Read more](/details/ollama.md)) `Open Source` `AI-Powered`
+- [OrbStack](https://orbstack.dev/) - Fast Docker and Linux machine runner for macOS. ([Read more](/details/orbstack.md)) `Freemium` `Free Plan` `Containers`
+- [Podman](https://podman.io/) - Daemonless container engine compatible with Docker commands. ([Read more](/details/podman.md)) `Open Source` `Containers`
+- [Podman Desktop](https://podman-desktop.io/) - GUI for managing containers and Kubernetes with Podman. ([Read more](/details/podman-desktop.md)) `Open Source` `Containers`
+- [Process Compose](https://f1bonacc1.github.io/process-compose/) - Scheduler and orchestrator for non-containerized applications. ([Read more](/details/process-compose.md)) `Open Source`
+- [pyenv](https://github.com/pyenv/pyenv) - Simple Python version management. ([Read more](/details/pyenv.md)) `Open Source` `Python`
+- [Rancher Desktop](https://rancherdesktop.io/) - Desktop app for container management and Kubernetes. ([Read more](/details/rancher-desktop.md)) `Open Source` `Containers` `Kubernetes`
+- [rustup](https://rustup.rs/) - Installer and toolchain manager for Rust. ([Read more](/details/rustup.md)) `Open Source`
+- [SDKMAN](https://sdkman.io/) - Manages parallel versions of JVM-based SDKs on Unix systems. ([Read more](/details/sdkman.md)) `Open Source`
+- [Skaffold](https://skaffold.dev/) - Command-line tool that automates build and deploy loops for Kubernetes apps. ([Read more](/details/skaffold.md)) `Open Source` `Kubernetes`
+- [Telepresence](https://telepresence.io/) - Connects a local machine to a remote Kubernetes cluster for development. ([Read more](/details/telepresence.md)) `Open Source` `Kubernetes`
+- [Tilt](https://tilt.dev/) - Local development tool for multi-service Kubernetes apps with live updates. ([Read more](/details/tilt.md)) `Open Source` `Kubernetes`
+- [Vagrant](https://developer.hashicorp.com/vagrant) - Tool for building and managing portable virtual machine environments. ([Read more](/details/vagrant.md)) `Freemium` `Free Plan`
+- [VirtualBox](https://www.virtualbox.org/) - Cross-platform virtualization software for running guest operating systems. ([Read more](/details/virtualbox.md)) `Open Source`
+- [Volta](https://volta.sh/) - JavaScript toolchain manager that pins tool versions per project. ([Read more](/details/volta.md)) `Open Source` `JavaScript`
+
+## Observability & Debugging
+
+- [Airbrake](https://www.airbrake.io/) - Error and performance monitoring for web and mobile apps. ([Read more](/details/airbrake.md)) `Paid` `Errors`
+- [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) - Handles alerts from Prometheus and routes them to receivers. ([Read more](/details/alertmanager.md)) `Open Source`
+- [Apache SkyWalking](https://skywalking.apache.org/) - Application performance monitoring system designed for microservices and cloud native setups. ([Read more](/details/apache-skywalking.md)) `Open Source`
+- [Axiom](https://axiom.co/) - Managed platform for ingesting and querying event, log and trace data without running the storage infrastructure yourself. ([Read more](/details/axiom.md)) `Freemium` `Free Plan` `Logs`
+- [Better Stack](https://betterstack.com/) - Uptime monitoring, incident management and log management in one platform. ([Read more](/details/better-stack.md)) `Freemium` `Free Plan` `Logs`
+- [Bugsink](https://www.bugsink.com/) - Self-hosted error tracking tool compatible with Sentry SDKs. ([Read more](/details/bugsink.md)) `Freemium` `Free Plan` `Self-Hosted` `Errors`
+- [Bugsnag](https://www.bugsnag.com/) - Error monitoring and stability scoring for web and mobile apps. ([Read more](/details/bugsnag.md)) `Paid` `Errors`
+- [Checkly](https://www.checklyhq.com/) - Monitoring as code that runs Playwright checks against production. ([Read more](/details/checkly.md)) `Freemium` `Free Plan` `Monitoring`
+- [Chrome DevTools](https://developer.chrome.com/docs/devtools) - Debugging and profiling tools built into Chrome. ([Read more](/details/chrome-devtools.md)) `Free Plan` `Browser`
+- [Coroot](https://coroot.com/) - Open-source observability with service maps and AI-assisted root cause analysis. ([Read more](/details/coroot.md)) `Open Source`
+- [Cribl](https://cribl.io/) - Data pipeline platform for routing and reshaping log and metric streams. ([Read more](/details/cribl.md)) `Freemium` `Free Plan` `Logs`
+- [Datadog](https://www.datadoghq.com/) - Cloud monitoring platform for metrics, traces, logs and security. ([Read more](/details/datadog.md)) `Paid` `Monitoring`
+- [Delve](https://github.com/go-delve/delve) - Debugger for the Go programming language. ([Read more](/details/delve.md)) `Open Source`
+- [Dynatrace](https://www.dynatrace.com/) - AI-assisted observability and application security platform. ([Read more](/details/dynatrace.md)) `Paid`
+- [Elastic APM](https://www.elastic.co/observability/application-performance-monitoring) - Application performance monitoring that is part of Elastic Observability. ([Read more](/details/elastic-apm.md)) `Freemium` `Free Plan`
+- [Elastic Stack](https://www.elastic.co/elastic-stack) - Elasticsearch, Kibana and Beats for log search and analytics. ([Read more](/details/elastic-stack.md)) `Freemium` `Free Plan` `Logs`
+- [Firefox Developer Tools](https://firefox-source-docs.mozilla.org/devtools-user/) - Debugging and inspection tools built into Firefox. ([Read more](/details/firefox-developer-tools.md)) `Free Plan` `Browser`
+- [Fluent Bit](https://fluentbit.io/) - Lightweight log processor and forwarder from the Fluentd family. ([Read more](/details/fluent-bit.md)) `Open Source` `Logs`
+- [Fluentd](https://www.fluentd.org/) - Open-source data collector that unifies log collection and routing. ([Read more](/details/fluentd.md)) `Open Source` `Logs`
+- [FullStory](https://www.fullstory.com/) - Digital experience analytics with session replay and error insights. ([Read more](/details/fullstory.md)) `Paid`
+- [GDB](https://www.sourceware.org/gdb/) - GNU debugger for programs written in C, C++ and other languages. ([Read more](/details/gdb.md)) `Open Source`
+- [GlitchTip](https://glitchtip.com/) - Open-source error tracking compatible with Sentry SDKs. ([Read more](/details/glitchtip.md)) `Open Source` `Self-Hosted` `Errors`
+- [GoAccess](https://goaccess.io/) - Real-time web log analyzer that runs in a terminal or browser. ([Read more](/details/goaccess.md)) `Open Source` `Logs`
+- [Grafana](https://grafana.com/) - Open-source dashboarding tool for visualizing metrics, logs and traces from many sources. ([Read more](/details/grafana.md)) `Open Source`
+- [Grafana Cloud](https://grafana.com/products/cloud/) - Hosted stack of Grafana, Prometheus, Loki and Tempo with a free tier. ([Read more](/details/grafana-cloud.md)) `Freemium` `Free Plan`
+- [Grafana Loki](https://grafana.com/oss/loki/) - Log aggregation system that indexes labels rather than the full text of logs. ([Read more](/details/grafana-loki.md)) `Open Source` `Logs`
+- [Grafana Tempo](https://grafana.com/oss/tempo/) - Distributed tracing backend that stores traces in object storage. ([Read more](/details/grafana-tempo.md)) `Open Source`
+- [Graylog](https://graylog.org/) - Log management platform with an open core and enterprise add-ons. ([Read more](/details/graylog.md)) `Freemium` `Free Plan` `Logs`
+- [Helicone](https://www.helicone.ai/) - AI gateway and LLM observability platform for routing requests to model providers and monitoring usage, latency and cost. ([Read more](/details/helicone.md)) `Open Source`
+- [Honeybadger](https://www.honeybadger.io/) - Error tracking, uptime and cron monitoring for developers. ([Read more](/details/honeybadger.md)) `Paid` `Errors`
+- [Honeycomb](https://www.honeycomb.io/) - Observability tool for high-cardinality event data and distributed tracing. ([Read more](/details/honeycomb.md)) `Freemium` `Free Plan`
+- [incident.io](https://incident.io/) - Incident management that runs response from Slack and Teams. ([Read more](/details/incident-io.md)) `Paid`
+- [Instatus](https://instatus.com/) - Status page service with a free plan and custom domains. ([Read more](/details/instatus.md)) `Freemium` `Free Plan`
+- [Jaeger](https://www.jaegertracing.io/) - Distributed tracing platform originally built at Uber and now part of the CNCF. ([Read more](/details/jaeger.md)) `Open Source`
+- [Kubeshark](https://kubeshark.com/) - Traffic viewer for Kubernetes clusters, like Wireshark for the cluster. ([Read more](/details/kubeshark.md)) `Open Source` `Kubernetes`
+- [Langfuse](https://langfuse.com/) - Open-source LLM engineering platform for tracing, evals and prompt management. ([Read more](/details/langfuse.md)) `Open Source`
+- [LangSmith](https://www.langchain.com/langsmith) - Platform for debugging, testing and monitoring LLM applications. ([Read more](/details/langsmith.md)) `Freemium` `Free Plan`
+- [LLDB](https://lldb.llvm.org/) - LLVM debugger used in Xcode and by many language toolchains. ([Read more](/details/lldb.md)) `Open Source`
+- [LogRocket](https://logrocket.com/) - Session replay and product analytics for debugging front-end issues. ([Read more](/details/logrocket.md)) `Freemium` `Free Plan`
+- [Logstash](https://www.elastic.co/logstash) - Server-side data processing pipeline for ingesting and transforming logs. ([Read more](/details/logstash.md)) `Open Source` `Logs`
+- [Netdata](https://www.netdata.cloud/) - Real-time infrastructure monitoring with per-second metrics and auto-discovery. ([Read more](/details/netdata.md)) `Open Source` `Monitoring`
+- [New Relic](https://newrelic.com/) - Observability platform for application performance, infrastructure and logs. ([Read more](/details/new-relic.md)) `Freemium` `Free Plan` `Monitoring`
+- [OpenSearch](https://opensearch.org/) - Community-driven search and analytics suite with dashboards. ([Read more](/details/opensearch.md)) `Open Source` `Logs`
+- [OpenTelemetry](https://opentelemetry.io/) - Vendor-neutral standard and SDKs for collecting traces, metrics and logs. ([Read more](/details/opentelemetry.md)) `Open Source`
+- [Opsgenie](https://www.atlassian.com/software/opsgenie) - Atlassian alerting and on-call scheduling product. Its site now points users to migrate to Jira Service Management, which takes over these functions. ([Read more](/details/opsgenie.md)) `Freemium` `Free Plan`
+- [PagerDuty](https://www.pagerduty.com/) - On-call, alerting and incident response platform. ([Read more](/details/pagerduty.md)) `Paid`
+- [Parca](https://www.parca.dev/) - Open-source continuous profiling using eBPF. ([Read more](/details/parca.md)) `Open Source`
+- [Pingdom](https://www.pingdom.com/) - Website availability and performance monitoring from SolarWinds. ([Read more](/details/pingdom.md)) `Paid`
+- [Pixie](https://px.dev/) - Open-source Kubernetes observability using eBPF. ([Read more](/details/pixie.md)) `Open Source` `Kubernetes`
+- [PostHog](https://posthog.com/) - Open-source product analytics suite with session replay and feature flags. ([Read more](/details/posthog.md)) `Open Source`
+- [Prometheus](https://prometheus.io/) - Time-series monitoring system and alerting toolkit from the CNCF. ([Read more](/details/prometheus.md)) `Open Source`
+- [py-spy](https://github.com/benfred/py-spy) - Sampling profiler for Python programs that needs no code changes. ([Read more](/details/py-spy.md)) `Open Source` `Python`
+- [Pyroscope](https://grafana.com/oss/pyroscope/) - Continuous profiling platform now part of Grafana. ([Read more](/details/pyroscope.md)) `Open Source`
+- [Raygun](https://raygun.com/) - Crash reporting, real user monitoring and APM. ([Read more](/details/raygun.md)) `Paid` `Errors`
+- [React Developer Tools](https://react.dev/learn/react-developer-tools) - Browser extension for inspecting React component trees and profiling renders. ([Read more](/details/react-developer-tools.md)) `Free Plan`
+- [Reactotron](https://github.com/infinitered/reactotron) - Desktop app for inspecting React and React Native apps. ([Read more](/details/reactotron.md)) `Open Source`
+- [Redux DevTools](https://github.com/reduxjs/redux-devtools) - Tools for inspecting and replaying Redux state changes. ([Read more](/details/redux-devtools.md)) `Open Source`
+- [Rollbar](https://rollbar.com/) - Error monitoring service that groups and tracks exceptions across deployments. ([Read more](/details/rollbar.md)) `Freemium` `Free Plan` `Errors`
+- [rr](https://rr-project.org/) - Records and replays program executions for deterministic debugging on Linux. ([Read more](/details/rr.md)) `Open Source`
+- [Sentry](https://sentry.io/) - Error tracking and performance monitoring with SDKs for many languages. ([Read more](/details/sentry.md)) `Freemium` `Free Plan` `Errors`
+- [Seq](https://datalust.co/seq) - Self-hosted server for centralizing structured logs, metrics and traces, so data stays inside your own infrastructure. ([Read more](/details/seq.md)) `Freemium` `Free Plan` `Logs`
+- [SigNoz](https://signoz.io/) - Open-source observability platform built on OpenTelemetry with logs, metrics and traces. ([Read more](/details/signoz.md)) `Open Source`
+- [Speedscope](https://www.speedscope.app/) - Web-based viewer for profiler flame graphs across languages. ([Read more](/details/speedscope.md)) `Open Source`
+- [Splunk](https://www.splunk.com/) - Platform for searching, monitoring and analyzing machine-generated data. ([Read more](/details/splunk.md)) `Paid` `Logs`
+- [Statuspage](https://www.atlassian.com/software/statuspage) - Hosted status page product from Atlassian for communicating incidents. ([Read more](/details/statuspage.md)) `Freemium` `Free Plan`
+- [Telegraf](https://www.influxdata.com/time-series-platform/telegraf/) - Plugin-driven agent for collecting and sending metrics and events. ([Read more](/details/telegraf.md)) `Open Source`
+- [Uptime Kuma](https://uptime.kuma.pet/) - Self-hosted monitoring tool for tracking uptime of HTTP, TCP and other services. ([Read more](/details/uptime-kuma.md)) `Open Source` `Self-Hosted`
+- [UptimeRobot](https://uptimerobot.com/) - Website and service uptime monitoring with a free plan. ([Read more](/details/uptimerobot.md)) `Freemium` `Free Plan`
+- [Uptrace](https://uptrace.dev/) - OpenTelemetry-based APM with tracing, metrics and logs and a self-host option. ([Read more](/details/uptrace.md)) `Open Source`
+- [Vector](https://vector.dev/) - High-performance pipeline for collecting, transforming and routing logs and metrics. ([Read more](/details/vector.md)) `Open Source` `Logs`
+- [VictoriaMetrics](https://victoriametrics.com/) - Fast time-series database and monitoring solution compatible with Prometheus. ([Read more](/details/victoriametrics.md)) `Open Source`
+- [Vue DevTools](https://devtools.vuejs.org/) - Browser and standalone devtools for debugging Vue applications. ([Read more](/details/vue-devtools.md)) `Open Source`
+- [Wireshark](https://www.wireshark.org/) - Network protocol analyzer for capturing and inspecting packet traffic. ([Read more](/details/wireshark.md)) `Open Source`
+- [Zabbix](https://www.zabbix.com/) - Open-source monitoring for networks, servers and applications. ([Read more](/details/zabbix.md)) `Open Source` `Monitoring`
+- [Zipkin](https://zipkin.io/) - Distributed tracing system that helps troubleshoot latency problems. ([Read more](/details/zipkin.md)) `Open Source`
+
+## Security & Secrets
+
+- [1Password Developer Tools](https://www.1password.dev/) - CLI, SDKs and integrations for using 1Password secrets in development and CI. ([Read more](/details/1password-developer-tools.md)) `Paid` `Secrets`
+- [age](https://github.com/FiloSottile/age) - Simple, modern file encryption tool. ([Read more](/details/age.md)) `Open Source`
+- [Aikido Security](https://www.aikido.dev/) - Developer-focused security platform that combines code, cloud and dependency scanning. ([Read more](/details/aikido-security.md)) `Freemium` `Free Plan`
+- [Auth0](https://auth0.com/) - Identity platform for adding login, MFA and access control to applications. ([Read more](/details/auth0.md)) `Freemium` `Free Plan`
+- [Authentik](https://goauthentik.io/) - Open-source identity provider with flexible flows and SSO. ([Read more](/details/authentik.md)) `Open Source`
+- [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/) - Managed service for storing and rotating secrets on AWS. ([Read more](/details/aws-secrets-manager.md)) `Paid` `Secrets`
+- [Azure Key Vault](https://azure.microsoft.com/products/key-vault) - Managed service for storing secrets, keys and certificates on Azure. ([Read more](/details/azure-key-vault.md)) `Paid` `Secrets`
+- [Bandit](https://bandit.readthedocs.io/) - Finds common security issues in Python code. ([Read more](/details/bandit.md)) `Open Source` `Python`
+- [Better Auth](https://www.better-auth.com/) - Framework-agnostic authentication library for TypeScript. ([Read more](/details/better-auth.md)) `Open Source` `TypeScript`
+- [Bitwarden](https://bitwarden.com/) - Password manager with open-source clients, a CLI and a Secrets Manager. ([Read more](/details/bitwarden.md)) `Freemium` `Free Plan`
+- [Burp Suite](https://portswigger.net/burp) - Web security testing toolkit with a free Community edition. ([Read more](/details/burp-suite.md)) `Freemium` `Free Plan`
+- [Cerbos](https://cerbos.dev/) - Open-source authorization layer with policy files. ([Read more](/details/cerbos.md)) `Open Source`
+- [Certbot](https://certbot.eff.org/) - Tool from the EFF that gets and renews Let's Encrypt certificates. ([Read more](/details/certbot.md)) `Open Source`
+- [Checkmarx](https://checkmarx.com/) - Application security testing platform for enterprises. ([Read more](/details/checkmarx.md)) `Enterprise`
+- [Checkov](https://www.checkov.io/) - Static analysis of infrastructure as code for misconfigurations. ([Read more](/details/checkov.md)) `Open Source`
+- [Clerk](https://clerk.com/) - Authentication and user management components for web apps. ([Read more](/details/clerk.md)) `Freemium` `Free Plan`
+- [CodeQL](https://codeql.github.com/) - Semantic code analysis engine for finding vulnerabilities, free for open-source projects. ([Read more](/details/codeql.md)) `Free Plan`
+- [Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub feature that opens pull requests to update vulnerable or outdated dependencies. ([Read more](/details/dependabot.md)) `Free Plan`
+- [detect-secrets](https://github.com/Yelp/detect-secrets) - Enterprise-friendly tool for preventing secrets entering a codebase. ([Read more](/details/detect-secrets.md)) `Open Source`
+- [Doppler](https://www.doppler.com/) - Secrets manager that syncs environment variables across environments. ([Read more](/details/doppler.md)) `Freemium` `Free Plan` `Secrets`
+- [External Secrets Operator](https://external-secrets.io/) - Syncs secrets from external stores into Kubernetes. ([Read more](/details/external-secrets-operator.md)) `Open Source` `Kubernetes` `Secrets`
+- [Falco](https://falco.org/) - Cloud native runtime security tool that detects unexpected behavior. ([Read more](/details/falco.md)) `Open Source` `Kubernetes`
+- [GitGuardian](https://www.gitguardian.com/) - Secret detection and remediation across repositories and developer tools. ([Read more](/details/gitguardian.md)) `Freemium` `Free Plan`
+- [Gitleaks](https://gitleaks.io/) - Detects hardcoded secrets in Git repositories and files. ([Read more](/details/gitleaks.md)) `Open Source`
+- [Google Secret Manager](https://cloud.google.com/security/products/secret-manager) - Service for storing API keys and other secrets on Google Cloud. ([Read more](/details/google-secret-manager.md)) `Paid` `Secrets`
+- [gosec](https://github.com/securego/gosec) - Security scanner for Go source code. ([Read more](/details/gosec.md)) `Open Source`
+- [Grype](https://github.com/anchore/grype) - Command-line scanner from Anchore that checks container images and file system directories for known vulnerabilities. ([Read more](/details/grype.md)) `Open Source`
+- [HashiCorp Vault](https://developer.hashicorp.com/vault) - Secrets management and encryption service for tokens, keys and certificates. ([Read more](/details/hashicorp-vault.md)) `Freemium` `Free Plan` `Secrets`
+- [Infisical](https://infisical.com/) - Open-source platform for managing secrets across teams and infrastructure. ([Read more](/details/infisical.md)) `Open Source` `Secrets`
+- [KeePassXC](https://keepassxc.org/) - Cross-platform community port of KeePass password manager. ([Read more](/details/keepassxc.md)) `Open Source`
+- [Keycloak](https://www.keycloak.org/) - Open-source identity and access management with SSO and OIDC. ([Read more](/details/keycloak.md)) `Open Source`
+- [KICS](https://kics.io/) - Finds security vulnerabilities and misconfigurations in infrastructure as code. ([Read more](/details/kics.md)) `Open Source`
+- [Kubescape](https://kubescape.io/) - Kubernetes security platform scanning clusters and manifests. ([Read more](/details/kubescape.md)) `Open Source` `Kubernetes`
+- [Let's Encrypt](https://letsencrypt.org/) - Free, automated certificate authority run as a non-profit. ([Read more](/details/let-s-encrypt.md)) `Free Plan`
+- [Mend](https://www.mend.io/) - Application security platform covering dependencies and code. ([Read more](/details/mend.md)) `Paid`
+- [mkcert](https://github.com/FiloSottile/mkcert) - Simple tool for making locally trusted development certificates. ([Read more](/details/mkcert.md)) `Open Source`
+- [Nuclei](https://projectdiscovery.io/nuclei) - Template-based vulnerability scanner for web apps and infrastructure you own. ([Read more](/details/nuclei.md)) `Open Source`
+- [Open Policy Agent](https://www.openpolicyagent.org/) - General-purpose policy engine for cloud native environments. ([Read more](/details/open-policy-agent.md)) `Open Source`
+- [OpenBao](https://openbao.org/) - Open-source fork of Vault under the Linux Foundation for managing secrets. ([Read more](/details/openbao.md)) `Open Source` `Secrets`
+- [OpenSSF Scorecard](https://scorecard.dev/) - Automated checks that rate the security practices of open-source projects. ([Read more](/details/openssf-scorecard.md)) `Open Source`
+- [Ory](https://www.ory.com/) - Open-source identity infrastructure including Kratos, Hydra and Keto. ([Read more](/details/ory.md)) `Open Source`
+- [OSV-Scanner](https://google.github.io/osv-scanner/) - Google tool that finds known vulnerabilities in dependencies using the OSV database. ([Read more](/details/osv-scanner.md)) `Open Source`
+- [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) - Software composition analysis tool that identifies known vulnerable dependencies. ([Read more](/details/owasp-dependency-check.md)) `Open Source`
+- [OWASP ZAP](https://www.zaproxy.org/) - Web application security scanner and proxy for testing your own sites. ([Read more](/details/owasp-zap.md)) `Open Source`
+- [Permit.io](https://www.permit.io/) - Authorization as a service with a policy editor. ([Read more](/details/permit-io.md)) `Freemium` `Free Plan`
+- [Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets) - Encrypts Kubernetes secrets so they can be stored safely in Git. ([Read more](/details/sealed-secrets.md)) `Open Source` `Kubernetes` `Secrets`
+- [Semgrep](https://semgrep.dev/) - Fast static analysis engine with rules written like the code you are searching for. ([Read more](/details/semgrep.md)) `Open Source`
+- [Sigstore](https://www.sigstore.dev/) - Open-source project for signing, verifying and protecting software. ([Read more](/details/sigstore.md)) `Open Source`
+- [Snyk](https://snyk.io/) - Developer security platform scanning code, dependencies, containers and IaC. ([Read more](/details/snyk.md)) `Freemium` `Free Plan`
+- [Socket](https://socket.dev/) - Dependency security tool that flags risky packages and behavior. ([Read more](/details/socket.md)) `Freemium` `Free Plan`
+- [SOPS](https://getsops.io/) - Editor for encrypted files that works with KMS, PGP and age. ([Read more](/details/sops.md)) `Open Source` `Secrets`
+- [Speakeasy](https://www.speakeasy.com/) - Platform that helps organizations find, protect and govern their AI agents, MCP servers and other AI-powered applications. ([Read more](/details/speakeasy.md)) `Freemium` `Free Plan` `API` `OpenAPI`
+- [SSL Labs](https://www.ssllabs.com/ssltest/) - Online test of a server's TLS configuration. ([Read more](/details/ssl-labs.md)) `Free Plan`
+- [Stytch](https://stytch.com/) - Authentication APIs including passkeys and one-time codes. ([Read more](/details/stytch.md)) `Freemium` `Free Plan`
+- [Supertokens](https://supertokens.com/) - Open-source authentication with a managed or self-hosted core. ([Read more](/details/supertokens.md)) `Open Source`
+- [Syft](https://github.com/anchore/syft) - Generates software bills of materials from images and filesystems. ([Read more](/details/syft.md)) `Open Source`
+- [tfsec](https://github.com/aquasecurity/tfsec) - Static analysis for Terraform, now merged into Trivy. ([Read more](/details/tfsec.md)) `Open Source`
+- [Trivy](https://trivy.dev/) - Scanner for vulnerabilities, misconfigurations and secrets in images and code. ([Read more](/details/trivy.md)) `Open Source` `Containers`
+- [TruffleHog](https://trufflesecurity.com/trufflehog) - Finds and verifies leaked credentials across repos and other sources. ([Read more](/details/trufflehog.md)) `Open Source`
+- [Veracode](https://www.veracode.com/) - Application security testing and software composition analysis platform. ([Read more](/details/veracode.md)) `Enterprise`
+- [WorkOS](https://workos.com/) - APIs for enterprise features like SSO and directory sync. ([Read more](/details/workos.md)) `Freemium` `Free Plan`
+- [Zitadel](https://zitadel.com/) - Open-source identity management platform with multi-tenancy. ([Read more](/details/zitadel.md)) `Open Source`
+
+## Terminal & CLI Tools
+
+- [Alacritty](https://alacritty.org/) - GPU-accelerated terminal emulator focused on simplicity and speed. ([Read more](/details/alacritty.md)) `Open Source`
+- [asciinema](https://asciinema.org/) - Records and shares terminal sessions as lightweight text-based recordings. ([Read more](/details/asciinema.md)) `Open Source`
+- [Atuin](https://atuin.sh/) - Replaces shell history with a searchable SQLite database that can sync across machines. ([Read more](/details/atuin.md)) `Open Source`
+- [bat](https://github.com/sharkdp/bat) - Cat clone with syntax highlighting and Git integration. ([Read more](/details/bat.md)) `Open Source`
+- [BorgBackup](https://www.borgbackup.org/) - Deduplicating backup program with compression and encryption. ([Read more](/details/borgbackup.md)) `Open Source`
+- [bottom](https://github.com/ClementTsang/bottom) - Customizable graphical process and system monitor for the terminal. ([Read more](/details/bottom.md)) `Open Source`
+- [btop](https://github.com/aristocratos/btop) - Resource monitor showing CPU, memory, disks, network and processes. ([Read more](/details/btop.md)) `Open Source`
+- [Bun](https://bun.sh/) - JavaScript runtime, bundler, test runner and package manager in one binary. ([Read more](/details/bun.md)) `Open Source` `Package Manager`
+- [Bundler](https://bundler.io/) - Dependency manager for Ruby projects. ([Read more](/details/bundler.md)) `Open Source` `Package Manager`
+- [Cargo](https://doc.rust-lang.org/cargo/) - Rust's build tool and package manager. ([Read more](/details/cargo.md)) `Open Source` `Package Manager`
+- [Charm](https://charm.land/) - Libraries and tools for building terminal applications, including Bubble Tea. ([Read more](/details/charm.md)) `Open Source`
+- [Chocolatey](https://chocolatey.org/) - Package manager for Windows with community and paid editions. ([Read more](/details/chocolatey.md)) `Freemium` `Free Plan` `Package Manager`
+- [Composer](https://getcomposer.org/) - Dependency manager for PHP. ([Read more](/details/composer.md)) `Open Source` `Package Manager`
+- [curl](https://curl.se/) - Command-line tool and library for transferring data with URLs across many protocols. ([Read more](/details/curl.md)) `Open Source`
+- [Deno](https://deno.com/) - Secure JavaScript and TypeScript runtime with built-in tooling. ([Read more](/details/deno.md)) `Open Source`
+- [entr](https://eradman.com/entrproject/) - Runs arbitrary commands when files change. ([Read more](/details/entr.md)) `Open Source` `Automation`
+- [eza](https://eza.rocks/) - Modern replacement for ls with colors, icons and Git status. ([Read more](/details/eza.md)) `Open Source`
+- [fd](https://github.com/sharkdp/fd) - Simple, fast alternative to the find command. ([Read more](/details/fd.md)) `Open Source`
+- [Fish shell](https://fishshell.com/) - Friendly interactive shell with autosuggestions and syntax highlighting. ([Read more](/details/fish-shell.md)) `Open Source`
+- [fx](https://fx.wtf/) - Terminal JSON viewer and processor. ([Read more](/details/fx.md)) `Open Source`
+- [fzf](https://github.com/junegunn/fzf) - General-purpose fuzzy finder for files, history and any list piped to it. ([Read more](/details/fzf.md)) `Open Source`
+- [Ghostty](https://ghostty.org/) - Fast, native terminal emulator written in Zig. ([Read more](/details/ghostty.md)) `Open Source`
+- [glow](https://github.com/charmbracelet/glow) - Renders Markdown in the terminal. ([Read more](/details/glow.md)) `Open Source`
+- [GNU Parallel](https://www.gnu.org/software/parallel/) - Shell tool for executing jobs in parallel. ([Read more](/details/gnu-parallel.md)) `Open Source` `Automation`
+- [gron](https://github.com/tomnomnom/gron) - Makes JSON greppable by flattening it to assignments. ([Read more](/details/gron.md)) `Open Source`
+- [Gum](https://github.com/charmbracelet/gum) - Adds glamorous interactive elements to shell scripts. ([Read more](/details/gum.md)) `Open Source`
+- [Homebrew](https://brew.sh/) - Package manager for macOS and Linux. ([Read more](/details/homebrew.md)) `Open Source` `Package Manager`
+- [htop](https://htop.dev/) - Interactive process viewer for the terminal. ([Read more](/details/htop.md)) `Open Source`
+- [hyperfine](https://github.com/sharkdp/hyperfine) - Command-line benchmarking tool with statistical analysis. ([Read more](/details/hyperfine.md)) `Open Source`
+- [iTerm2](https://iterm2.com/) - Feature-rich terminal replacement for macOS. ([Read more](/details/iterm2.md)) `Open Source`
+- [jq](https://jqlang.org/) - Command-line processor for slicing and transforming JSON. ([Read more](/details/jq.md)) `Open Source`
+- [Just](https://just.systems/) - Command runner that saves project recipes in a justfile. ([Read more](/details/just.md)) `Open Source`
+- [Kitty](https://sw.kovidgoyal.net/kitty/) - GPU-based terminal emulator with graphics support and scripting. ([Read more](/details/kitty.md)) `Open Source`
+- [Lnav](https://lnav.org/) - Terminal log file viewer that detects formats and supports SQL queries. ([Read more](/details/lnav.md)) `Open Source` `Logs`
+- [Miller](https://miller.readthedocs.io/) - Command-line tool for working with CSV, TSV and JSON like awk and sed. ([Read more](/details/miller.md)) `Open Source`
+- [navi](https://github.com/denisidoro/navi) - Terminal tool for browsing and running saved command snippets interactively. ([Read more](/details/navi.md)) `Open Source`
+- [ncdu](https://dev.yorhel.nl/ncdu) - Disk usage analyzer with an ncurses interface. ([Read more](/details/ncdu.md)) `Open Source`
+- [Node.js](https://nodejs.org/) - Cross-platform JavaScript runtime built on V8. ([Read more](/details/node-js.md)) `Open Source`
+- [Nushell](https://www.nushell.sh/) - Shell that treats command output as structured tables. ([Read more](/details/nushell.md)) `Open Source`
+- [Oh My Zsh](https://ohmyz.sh/) - Framework for managing Zsh configuration with plugins and themes. ([Read more](/details/oh-my-zsh.md)) `Open Source`
+- [OpenSSH](https://www.openssh.org/) - Standard suite of secure remote login and file transfer tools. ([Read more](/details/openssh.md)) `Open Source`
+- [pipx](https://pipx.pypa.io/) - Installs and runs Python applications in isolated environments. ([Read more](/details/pipx.md)) `Open Source` `Python`
+- [pnpm](https://pnpm.io/) - Fast, disk-efficient package manager for JavaScript. ([Read more](/details/pnpm.md)) `Open Source` `Package Manager` `JavaScript`
+- [Poetry](https://python-poetry.org/) - Python dependency management and packaging tool. ([Read more](/details/poetry.md)) `Open Source` `Package Manager` `Python`
+- [PowerShell](https://learn.microsoft.com/powershell/) - Cross-platform shell and scripting language from Microsoft. ([Read more](/details/powershell.md)) `Open Source`
+- [rclone](https://rclone.org/) - Command-line program for syncing files to and from cloud storage. ([Read more](/details/rclone.md)) `Open Source`
+- [restic](https://restic.net/) - Fast, encrypted, deduplicating backup program. ([Read more](/details/restic.md)) `Open Source`
+- [ripgrep](https://github.com/BurntSushi/ripgrep) - Fast recursive search tool that respects gitignore rules. ([Read more](/details/ripgrep.md)) `Open Source`
+- [rsync](https://rsync.samba.org/) - Fast incremental file transfer and synchronization utility. ([Read more](/details/rsync.md)) `Open Source`
+- [scc](https://github.com/boyter/scc) - Fast code counter that also estimates complexity. ([Read more](/details/scc.md)) `Open Source`
+- [Scoop](https://scoop.sh/) - Command-line installer for Windows. ([Read more](/details/scoop.md)) `Open Source` `Package Manager`
+- [sd](https://github.com/chmln/sd) - Intuitive find and replace tool, an alternative to sed. ([Read more](/details/sd.md)) `Open Source`
+- [Starship](https://starship.rs/) - Cross-shell prompt that shows context such as Git branch and language versions. ([Read more](/details/starship.md)) `Open Source`
+- [Task](https://taskfile.dev/) - Task runner and build tool in Go that uses YAML files as an alternative to Make. ([Read more](/details/task.md)) `Open Source`
+- [Termius](https://termius.com/) - SSH client with vaults and sync across desktop and mobile. ([Read more](/details/termius.md)) `Freemium` `Free Plan`
+- [thefuck](https://github.com/nvbn/thefuck) - Corrects mistakes in your previous console command. ([Read more](/details/thefuck.md)) `Open Source`
+- [tldr pages](https://tldr.sh/) - Community-written simplified man pages with practical examples. ([Read more](/details/tldr-pages.md)) `Open Source` `Docs`
+- [tmux](https://github.com/tmux/tmux) - Terminal multiplexer for running several sessions in one window. ([Read more](/details/tmux.md)) `Open Source`
+- [tokei](https://github.com/XAMPPRocky/tokei) - Counts lines of code by language quickly. ([Read more](/details/tokei.md)) `Open Source`
+- [uv](https://docs.astral.sh/uv/) - Python package and project manager from Astral, implemented in Rust, covering dependency installs and project workflows from a single command-line tool. ([Read more](/details/uv.md)) `Open Source` `Package Manager` `Python`
+- [VHS](https://github.com/charmbracelet/vhs) - Writes terminal GIFs as code. ([Read more](/details/vhs.md)) `Open Source`
+- [Warp](https://www.warp.dev/) - Rust-based terminal with command blocks, an AI assistant and shared workflows. ([Read more](/details/warp.md)) `Freemium` `Free Plan` `AI-Powered`
+- [watchexec](https://github.com/watchexec/watchexec) - Runs commands when files change. ([Read more](/details/watchexec.md)) `Open Source` `Automation`
+- [WezTerm](https://wezterm.org/) - GPU-accelerated terminal and multiplexer configured with Lua. ([Read more](/details/wezterm.md)) `Open Source`
+- [Windows Terminal](https://github.com/microsoft/terminal) - Microsoft's modern terminal application for command-line tools on Windows. ([Read more](/details/windows-terminal.md)) `Open Source`
+- [WinGet](https://learn.microsoft.com/windows/package-manager/) - Microsoft's official package manager for Windows. ([Read more](/details/winget.md)) `Open Source` `Package Manager`
+- [Yarn](https://yarnpkg.com/) - JavaScript package manager with workspaces and plug-n-play installs. ([Read more](/details/yarn.md)) `Open Source` `Package Manager` `JavaScript`
+- [Yazi](https://yazi-rs.github.io/) - Rust-based file manager for the terminal that uses asynchronous I/O. ([Read more](/details/yazi.md)) `Open Source`
+- [yq](https://mikefarah.gitbook.io/yq/) - Command-line processor for YAML, JSON and XML files. ([Read more](/details/yq.md)) `Open Source`
+- [Zellij](https://zellij.dev/) - Terminal workspace and multiplexer with layouts and plugins written in Rust. ([Read more](/details/zellij.md)) `Open Source`
+- [zoxide](https://github.com/ajeetdsouza/zoxide) - Smarter cd command that learns the directories you use most. ([Read more](/details/zoxide.md)) `Open Source`
+
+## Testing & QA
+
+- [Allure Report](https://allurereport.org/) - Test reporting tool that turns results into readable interactive reports. ([Read more](/details/allure-report.md)) `Open Source`
+- [Apache JMeter](https://jmeter.apache.org/) - Java application for load testing and measuring performance of services. ([Read more](/details/apache-jmeter.md)) `Open Source`
+- [Appium](https://appium.io/) - Automation framework for testing native, hybrid and mobile web apps. ([Read more](/details/appium.md)) `Open Source` `Mobile` `Automation`
+- [Applitools](https://applitools.com/) - Visual AI testing platform that compares UI screenshots across browsers. ([Read more](/details/applitools.md)) `Paid` `AI-Powered`
+- [Artillery](https://www.artillery.io/) - Load and functional testing toolkit for APIs and websites. ([Read more](/details/artillery.md)) `Open Source`
+- [axe](https://www.deque.com/axe/) - Accessibility testing engine and browser tools from Deque. ([Read more](/details/axe.md)) `Freemium` `Free Plan`
+- [Biome](https://biomejs.dev/) - Fast toolchain for linting and formatting web code written in Rust. ([Read more](/details/biome.md)) `Open Source`
+- [BrowserStack](https://www.browserstack.com/) - Cloud access to real browsers and devices for manual and automated testing. ([Read more](/details/browserstack.md)) `Paid`
+- [Chromatic](https://www.chromatic.com/) - Visual testing and review service for Storybook components. ([Read more](/details/chromatic.md)) `Freemium` `Free Plan`
+- [Codacy](https://www.codacy.com/) - Automated code quality and security review platform for pull requests. ([Read more](/details/codacy.md)) `Freemium` `Free Plan`
+- [Codecov](https://about.codecov.io/) - Code coverage reporting service that comments on pull requests. ([Read more](/details/codecov.md)) `Freemium` `Free Plan`
+- [Coveralls](https://coveralls.io/) - Coverage tracking service that integrates with CI. ([Read more](/details/coveralls.md)) `Freemium` `Free Plan`
+- [Cucumber](https://cucumber.io/) - Tool for behavior-driven development that runs plain-language specifications. ([Read more](/details/cucumber.md)) `Open Source`
+- [Currents](https://currents.dev/) - Cloud dashboard for Cypress and Playwright runs with parallel execution. ([Read more](/details/currents.md)) `Freemium` `Free Plan`
+- [Cypress](https://www.cypress.io/) - Browser testing tool with a time-travel runner and an optional cloud dashboard. ([Read more](/details/cypress.md)) `Freemium` `Free Plan` `Browser`
+- [Cypress Cloud](https://www.cypress.io/cloud) - Hosted dashboard for Cypress test runs with parallelization and analytics. ([Read more](/details/cypress-cloud.md)) `Freemium` `Free Plan`
+- [Detox](https://wix.github.io/Detox/) - Gray-box end-to-end testing framework for mobile apps, especially React Native. ([Read more](/details/detox.md)) `Open Source` `Mobile`
+- [Dredd](https://dredd.org/) - Command-line tool that validates an API implementation against its documentation. ([Read more](/details/dredd.md)) `Open Source`
+- [ESLint](https://eslint.org/) - Pluggable linter for finding and fixing problems in JavaScript and TypeScript. ([Read more](/details/eslint.md)) `Open Source` `JavaScript`
+- [Espresso](https://developer.android.com/training/testing/espresso) - Android's official framework for writing reliable UI tests. ([Read more](/details/espresso.md)) `Free Plan`
+- [Firebase Test Lab](https://firebase.google.com/docs/test-lab) - Google cloud service for running app tests on real and virtual devices. ([Read more](/details/firebase-test-lab.md)) `Freemium` `Free Plan` `Mobile`
+- [Gatling](https://gatling.io/) - Load testing tool with scenarios written as code and an enterprise cloud edition. ([Read more](/details/gatling.md)) `Freemium` `Free Plan`
+- [Jest](https://jestjs.io/) - JavaScript test runner with snapshot testing and mocking built in. ([Read more](/details/jest.md)) `Open Source` `JavaScript`
+- [JUnit](https://junit.org/) - Unit testing framework for Java and other languages on the JVM, with annotations and assertions for writing automated tests. ([Read more](/details/junit.md)) `Open Source` `Java`
+- [k6](https://k6.io/) - Load testing tool where scripts are written in JavaScript, from Grafana Labs. ([Read more](/details/k6.md)) `Open Source`
+- [Karate](https://www.karatelabs.io/) - Test framework that combines API testing, mocks and performance checks in a readable DSL. ([Read more](/details/karate.md)) `Open Source`
+- [Katalon](https://katalon.com/) - Test automation platform for web, API, mobile and desktop testing. ([Read more](/details/katalon.md)) `Freemium` `Free Plan`
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse) - Automated auditing tool for web page performance, accessibility and SEO. ([Read more](/details/lighthouse.md)) `Open Source`
+- [Locust](https://locust.io/) - Load testing tool where user behavior is defined in Python code. ([Read more](/details/locust.md)) `Open Source` `Python`
+- [Mabl](https://www.mabl.com/) - Low-code test automation platform with auto-healing tests. ([Read more](/details/mabl.md)) `Paid` `AI-Powered`
+- [Maestro](https://docs.maestro.dev/) - Mobile UI testing tool that uses simple YAML flows for iOS and Android. ([Read more](/details/maestro.md)) `Open Source` `Mobile`
+- [Meticulous](https://www.meticulous.ai/) - Tool that records sessions to generate automatic frontend regression tests. ([Read more](/details/meticulous.md)) `Paid`
+- [Mocha](https://mochajs.org/) - Flexible JavaScript test framework running on Node.js and in browsers. ([Read more](/details/mocha.md)) `Open Source` `JavaScript`
+- [Mock Service Worker](https://mswjs.io/) - Intercepts network requests at the network level to mock APIs in tests and browsers. ([Read more](/details/mock-service-worker.md)) `Open Source` `Mocking`
+- [Mockito](https://site.mockito.org/) - Mocking framework for Java unit tests. ([Read more](/details/mockito.md)) `Open Source` `Java` `Mocking`
+- [Nightwatch.js](https://nightwatchjs.org/) - End-to-end testing framework for web apps built on WebDriver. ([Read more](/details/nightwatch-js.md)) `Open Source` `Browser`
+- [Pact](https://pact.io/) - Consumer-driven contract testing tool for verifying how services talk to each other. ([Read more](/details/pact.md)) `Open Source`
+- [Percy](https://percy.io/) - Visual regression testing service from BrowserStack. ([Read more](/details/percy.md)) `Freemium` `Free Plan`
+- [Playwright](https://playwright.dev/) - Microsoft's end-to-end testing framework driving Chromium, Firefox and WebKit. ([Read more](/details/playwright.md)) `Open Source` `Browser`
+- [Prettier](https://prettier.io/) - Opinionated code formatter for many web languages. ([Read more](/details/prettier.md)) `Open Source`
+- [Puppeteer](https://pptr.dev/) - Node.js library that controls Chrome through the DevTools protocol. ([Read more](/details/puppeteer.md)) `Open Source` `Browser`
+- [Pytest](https://docs.pytest.org/en/stable/) - Python testing framework with fixtures, plugins and simple assert syntax. ([Read more](/details/pytest.md)) `Open Source` `Python`
+- [Qase](https://qase.io/) - Test management platform with test cases, runs and integrations. ([Read more](/details/qase.md)) `Freemium` `Free Plan`
+- [Ranorex](https://www.ranorex.com/) - GUI test automation tool for desktop, web and mobile apps. ([Read more](/details/ranorex.md)) `Paid`
+- [Reflect](https://smartbear.com/product/reflect/) - No-code web test automation that records tests in a browser. ([Read more](/details/reflect.md)) `Paid`
+- [ReportPortal](https://reportportal.io/) - Test automation reporting and analytics platform you can self-host. ([Read more](/details/reportportal.md)) `Open Source`
+- [REST Assured](https://rest-assured.io/) - Java DSL for testing and validating REST services. ([Read more](/details/rest-assured.md)) `Open Source` `Java`
+- [Robot Framework](https://robotframework.org/) - Keyword-driven automation framework for acceptance testing and RPA. ([Read more](/details/robot-framework.md)) `Open Source`
+- [Ruff](https://docs.astral.sh/ruff/) - Very fast Python linter and formatter written in Rust. ([Read more](/details/ruff.md)) `Open Source` `Python`
+- [Sauce Labs](https://saucelabs.com/) - Cloud testing platform for web and mobile apps on real devices and browsers. ([Read more](/details/sauce-labs.md)) `Paid`
+- [Schemathesis](https://schemathesis.io/) - Property-based test tool that generates API calls from OpenAPI or GraphQL schemas. ([Read more](/details/schemathesis.md)) `Open Source`
+- [Selenium](https://www.selenium.dev/) - Browser automation project and WebDriver standard used for cross-browser testing. ([Read more](/details/selenium.md)) `Open Source` `Browser`
+- [ShellCheck](https://www.shellcheck.net/) - Static analysis tool that finds bugs in shell scripts. ([Read more](/details/shellcheck.md)) `Open Source`
+- [SmartBear TestComplete](https://smartbear.com/product/testcomplete/) - Automated UI testing tool for desktop, web and mobile applications. ([Read more](/details/smartbear-testcomplete.md)) `Paid`
+- [SonarCloud](https://www.sonarsource.com/products/sonarcloud/) - Hosted version of SonarQube that analyzes pull requests and branches. ([Read more](/details/sonarcloud.md)) `Freemium` `Free Plan`
+- [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Code quality and security analysis server with a free community edition. ([Read more](/details/sonarqube.md)) `Freemium` `Free Plan`
+- [Stryker](https://stryker-mutator.io/) - Mutation testing framework for JavaScript, .NET and Scala. ([Read more](/details/stryker.md)) `Open Source`
+- [Tavern](https://tavern.readthedocs.io/) - Pytest plugin for testing REST and MQTT APIs with YAML test files. ([Read more](/details/tavern.md)) `Open Source`
+- [TestCafe](https://testcafe.io/) - Node.js tool for end-to-end web testing that needs no WebDriver. ([Read more](/details/testcafe.md)) `Open Source` `Browser`
+- [Testcontainers](https://testcontainers.com/) - Libraries that start throwaway Docker containers for integration tests. ([Read more](/details/testcontainers.md)) `Open Source` `Containers`
+- [Testim](https://www.testim.io/) - AI-assisted test automation platform for web and mobile, part of Tricentis. ([Read more](/details/testim.md)) `Paid` `AI-Powered`
+- [Testing Library](https://testing-library.com/) - Family of utilities that test UI by interacting the way users do. ([Read more](/details/testing-library.md)) `Open Source`
+- [TestMu AI](https://www.testmuai.com/) - Cloud testing platform for running manual and automated browser and device tests, formerly named LambdaTest, with AI test agents. ([Read more](/details/testmu-ai.md)) `Freemium` `Free Plan`
+- [TestNG](https://testng.org/) - Java test framework inspired by JUnit with grouping and data-driven tests. ([Read more](/details/testng.md)) `Open Source` `Java`
+- [TestRail](https://www.testrail.com/) - Test case management software for planning and tracking QA work. ([Read more](/details/testrail.md)) `Paid`
+- [Tricentis Tosca](https://www.tricentis.com/products/automate-continuous-testing-tosca) - Model-based test automation platform for enterprise application testing. ([Read more](/details/tricentis-tosca.md)) `Enterprise`
+- [Vitest](https://vitest.dev/) - Vite-native test runner with a Jest-compatible API. ([Read more](/details/vitest.md)) `Open Source` `JavaScript`
+- [WebdriverIO](https://webdriver.io/) - Test automation framework for web and mobile apps on Node.js. ([Read more](/details/webdriverio.md)) `Open Source` `Browser`
+- [WebPageTest](https://www.webpagetest.org/) - Web performance testing tool that runs tests from real browsers around the world. ([Read more](/details/webpagetest.md)) `Freemium` `Free Plan`
+- [XCTest](https://developer.apple.com/documentation/xctest) - Apple's test framework integrated into Xcode for unit and UI tests. ([Read more](/details/xctest.md)) `Free Plan`
+- [Zephyr](https://smartbear.com/test-management/zephyr/) - Test management tools that work inside Jira. ([Read more](/details/zephyr.md)) `Paid`
+
+## Version Control & Code Review
+
+- [Azure DevOps](https://azure.microsoft.com/products/devops) - Microsoft suite with repos, boards, pipelines and test plans. ([Read more](/details/azure-devops.md)) `Freemium` `Free Plan`
+- [Bitbucket](https://bitbucket.org/) - Atlassian's Git hosting service with Jira and Pipelines integration. ([Read more](/details/bitbucket.md)) `Freemium` `Free Plan` `Hosting`
+- [Codeberg](https://codeberg.org/) - Non-profit Git hosting service run on Forgejo. ([Read more](/details/codeberg.md)) `Free Plan` `Hosting`
+- [CodeRabbit](https://www.coderabbit.ai/) - AI pull request reviewer that comments on diffs in GitHub and GitLab. ([Read more](/details/coderabbit.md)) `Freemium` `Free Plan` `AI-Powered` `Code Review`
+- [Commitizen](https://commitizen-tools.github.io/commitizen/) - Command-line helper for writing standardized commit messages and bumping versions. ([Read more](/details/commitizen.md)) `Open Source`
+- [Commitlint](https://commitlint.js.org/) - Checks that commit messages follow a convention. ([Read more](/details/commitlint.md)) `Open Source`
+- [Danger](https://danger.systems/) - Automates common code review chores in CI. ([Read more](/details/danger.md)) `Open Source` `Code Review` `Automation`
+- [delta](https://dandavison.github.io/delta/) - Syntax-highlighting pager for Git, diff and grep output. ([Read more](/details/delta.md)) `Open Source`
+- [difftastic](https://difftastic.wilfred.me.uk/) - Structural diff tool that understands syntax of many languages. ([Read more](/details/difftastic.md)) `Open Source`
+- [Forgejo](https://forgejo.org/) - Community-governed self-hosted forge forked from Gitea. ([Read more](/details/forgejo.md)) `Open Source` `Self-Hosted`
+- [Fork](https://git-fork.com/) - Graphical Git client for macOS and Windows, offered with a free evaluation period before a license is needed. ([Read more](/details/fork.md)) `Paid`
+- [Gerrit](https://www.gerritcodereview.com/) - Web-based code review and project management tool for Git. ([Read more](/details/gerrit.md)) `Open Source` `Code Review`
+- [Git](https://git-scm.com/) - Distributed version control system used by most software projects. ([Read more](/details/git.md)) `Open Source`
+- [Git LFS](https://git-lfs.com/) - Git extension for versioning large files outside the main repository. ([Read more](/details/git-lfs.md)) `Open Source`
+- [git-cliff](https://git-cliff.org/) - Changelog generator that uses Git history and custom templates. ([Read more](/details/git-cliff.md)) `Open Source`
+- [GitButler](https://gitbutler.com/) - Git client with virtual branches that lets you work on several branches at once. ([Read more](/details/gitbutler.md)) `Freemium` `Free Plan`
+- [Gitea](https://about.gitea.com/) - Lightweight self-hosted Git service written in Go. ([Read more](/details/gitea.md)) `Open Source` `Self-Hosted`
+- [GitHub](https://github.com/) - Git hosting platform with pull requests, issues, Actions and packages. ([Read more](/details/github.md)) `Freemium` `Free Plan` `Hosting`
+- [GitHub CLI](https://cli.github.com/) - Official command-line tool for GitHub pull requests, issues and repositories. ([Read more](/details/github-cli.md)) `Open Source` `CLI`
+- [GitKraken](https://www.gitkraken.com/) - Cross-platform Git client with a visual commit graph and merge tools. ([Read more](/details/gitkraken.md)) `Freemium` `Free Plan`
+- [GitLab](https://about.gitlab.com/) - DevOps platform with Git hosting, CI/CD and issue tracking, with a self-managed edition. ([Read more](/details/gitlab.md)) `Freemium` `Free Plan` `Self-Hosted`
+- [GitLab CLI](https://gitlab.com/gitlab-org/cli) - Official command-line tool for GitLab. ([Read more](/details/gitlab-cli.md)) `Open Source` `CLI`
+- [Gitui](https://github.com/gitui-org/gitui) - Keyboard-driven Git interface for the terminal, implemented in Rust. ([Read more](/details/gitui.md)) `Open Source`
+- [Graphite](https://graphite.com/) - Code review platform built around stacked pull requests with a CLI. ([Read more](/details/graphite.md)) `Freemium` `Free Plan` `Code Review`
+- [Greptile](https://www.greptile.com/) - AI code review bot that uses a full-repo index to review pull requests. ([Read more](/details/greptile.md)) `Paid` `AI-Powered` `Code Review`
+- [Husky](https://typicode.github.io/husky/) - Makes Git hooks easy to set up in JavaScript projects. ([Read more](/details/husky.md)) `Open Source`
+- [Jujutsu](https://docs.jj-vcs.dev/) - Git-compatible version control system with a different working model. ([Read more](/details/jujutsu.md)) `Open Source`
+- [Lazygit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for Git commands. ([Read more](/details/lazygit.md)) `Open Source`
+- [lefthook](https://github.com/evilmartians/lefthook) - Fast Git hooks manager for any project. ([Read more](/details/lefthook.md)) `Open Source`
+- [Mergify](https://mergify.com/) - Merge queue and automation for GitHub pull requests. ([Read more](/details/mergify.md)) `Freemium` `Free Plan`
+- [OneDev](https://onedev.io/) - Self-hosted Git server with built-in CI/CD and code search. ([Read more](/details/onedev.md)) `Open Source` `Self-Hosted` `CI/CD`
+- [Phorge](https://we.phorge.it/) - Community fork of Phabricator for code review and project tracking. ([Read more](/details/phorge.md)) `Open Source` `Code Review`
+- [pre-commit](https://pre-commit.com/) - Framework for managing multi-language Git pre-commit hooks. ([Read more](/details/pre-commit.md)) `Open Source`
+- [Review Board](https://www.reviewboard.org/) - Web-based code and document review tool. ([Read more](/details/review-board.md)) `Open Source` `Code Review`
+- [Reviewable](https://reviewable.io/) - Code review tool for GitHub pull requests with per-file discussion tracking. ([Read more](/details/reviewable.md)) `Freemium` `Free Plan` `Code Review`
+- [SourceHut](https://sourcehut.org/) - Minimalist hosting platform for open-source projects with mailing-list workflows. ([Read more](/details/sourcehut.md)) `Paid` `Hosting`
+- [Sourcetree](https://www.sourcetreeapp.com/) - Free Git client from Atlassian for Mac and Windows. ([Read more](/details/sourcetree.md)) `Free Plan`
+- [Sublime Merge](https://www.sublimemerge.com/) - Graphical Git client built by the team behind the Sublime Text editor, with line-by-line staging and commit editing on Mac, Windows and Linux. ([Read more](/details/sublime-merge.md)) `Paid`
+- [tig](https://jonas.github.io/tig/) - Text-mode interface for browsing Git repositories. ([Read more](/details/tig.md)) `Open Source`
+- [Tower](https://www.git-tower.com/) - Git client for Mac and Windows with visual history and undo. ([Read more](/details/tower.md)) `Paid`
+
+
+## Credits
+
+See [CREDITS.md](CREDITS.md) for the lists some entries were first found in.
+
+## ™️ Legal
+
+All product names, logos, and brands are the property of their respective owners. All company, product, and service names used in this repository, related repositories, and associated websites are for identification purposes only. The use of these names, logos, and brands does not imply endorsement, affiliation, or sponsorship.
+
+This work may include content generated by artificial intelligence (AI). While efforts have been made to ensure the accuracy and reliability of the information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the information contained herein. Users are advised to independently verify the information before making decisions based on it.
+
+We disclaim any responsibility for errors, omissions, or inaccuracies in the content, whether generated by humans, AI, or any other means. By using this work, you agree to use it at your own risk and acknowledge that the information provided may not always be current or accurate.
+
+If you believe that your intellectual property rights or other legal rights have been infringed, please contact us immediately at legal@ever.co and we will take appropriate action.
+
+## 🛡️ License
+
+Shield: [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
+
+This work is licensed under a
+
+[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
+
+[![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
+
+[cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
+
+[cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
+
+[cc-by-sa-shield]: https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg
