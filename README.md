@@ -16,7 +16,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Observability & Debugging (75)](#observability--debugging)
 - [Security & Secrets (62)](#security--secrets)
 - [Terminal & CLI Tools (71)](#terminal--cli-tools)
-- [Testing & QA (71)](#testing--qa)
+- [Testing & QA (72)](#testing--qa)
 - [Version Control & Code Review (40)](#version-control--code-review)
 
 
@@ -724,6 +724,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 
 ## Testing & QA
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Open-source pytest plugin and CLI that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unearned success claims, wrong or unauthorized tool calls and skipped approvals. ([Read more](/details/agentest.md)) `Open Source` `Python` `CLI`
 - [Allure Report](https://allurereport.org/) - Test reporting tool that turns results into readable interactive reports. ([Read more](/details/allure-report.md)) `Open Source`
 - [Apache JMeter](https://jmeter.apache.org/) - Java application for load testing and measuring performance of services. ([Read more](/details/apache-jmeter.md)) `Open Source`
 - [Appium](https://appium.io/) - Automation framework for testing native, hybrid and mobile web apps. ([Read more](/details/appium.md)) `Open Source` `Mobile` `Automation`
