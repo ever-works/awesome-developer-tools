@@ -13,7 +13,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Documentation (39)](#documentation)
 - [Infrastructure & DevOps (91)](#infrastructure--devops)
 - [Local Development & Environments (45)](#local-development--environments)
-- [Observability & Debugging (75)](#observability--debugging)
+- [Observability & Debugging (76)](#observability--debugging)
 - [Security & Secrets (62)](#security--secrets)
 - [Terminal & CLI Tools (71)](#terminal--cli-tools)
 - [Testing & QA (72)](#testing--qa)
@@ -507,6 +507,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 
 ## Observability & Debugging
 
+- [12happy](https://www.12hpy.com/) - Uptime monitoring and status pages for websites, APIs and servers. By default a failure is confirmed from a second location before an alert goes out. ([Read more](/details/12happy.md)) `Freemium` `Free Plan` `Monitoring`
 - [Airbrake](https://www.airbrake.io/) - Error and performance monitoring for web and mobile apps. ([Read more](/details/airbrake.md)) `Paid` `Errors`
 - [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) - Handles alerts from Prometheus and routes them to receivers. ([Read more](/details/alertmanager.md)) `Open Source`
 - [Apache SkyWalking](https://skywalking.apache.org/) - Application performance monitoring system designed for microservices and cloud native setups. ([Read more](/details/apache-skywalking.md)) `Open Source`
