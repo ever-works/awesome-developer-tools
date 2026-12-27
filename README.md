@@ -15,7 +15,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Local Development & Environments (45)](#local-development--environments)
 - [Observability & Debugging (77)](#observability--debugging)
 - [Security & Secrets (62)](#security--secrets)
-- [Terminal & CLI Tools (71)](#terminal--cli-tools)
+- [Terminal & CLI Tools (72)](#terminal--cli-tools)
 - [Testing & QA (72)](#testing--qa)
 - [Version Control & Code Review (40)](#version-control--code-review)
 
@@ -690,6 +690,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Miller](https://miller.readthedocs.io/) - Command-line tool for working with CSV, TSV and JSON like awk and sed. ([Read more](/details/miller.md)) `Open Source`
 - [navi](https://github.com/denisidoro/navi) - Terminal tool for browsing and running saved command snippets interactively. ([Read more](/details/navi.md)) `Open Source`
 - [ncdu](https://dev.yorhel.nl/ncdu) - Disk usage analyzer with an ncurses interface. ([Read more](/details/ncdu.md)) `Open Source`
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Command-line tool that checks the integrity, signatures and timestamp proofs of saved NeoMundi AI measurement records, offline and without an account. It works only on NeoMundi exports. ([Read more](/details/neomundi-evidence-verify.md)) `Open Source` `CLI`
 - [Node.js](https://nodejs.org/) - Cross-platform JavaScript runtime built on V8. ([Read more](/details/node-js.md)) `Open Source`
 - [Nushell](https://www.nushell.sh/) - Shell that treats command output as structured tables. ([Read more](/details/nushell.md)) `Open Source`
 - [Oh My Zsh](https://ohmyz.sh/) - Framework for managing Zsh configuration with plugins and themes. ([Read more](/details/oh-my-zsh.md)) `Open Source`
