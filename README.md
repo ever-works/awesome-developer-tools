@@ -11,9 +11,9 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Database Tools (69)](#database-tools)
 - [Design-to-Code & Frontend Tools (49)](#design-to-code--frontend-tools)
 - [Documentation (39)](#documentation)
-- [Infrastructure & DevOps (91)](#infrastructure--devops)
+- [Infrastructure & DevOps (92)](#infrastructure--devops)
 - [Local Development & Environments (45)](#local-development--environments)
-- [Observability & Debugging (76)](#observability--debugging)
+- [Observability & Debugging (77)](#observability--debugging)
 - [Security & Secrets (62)](#security--secrets)
 - [Terminal & CLI Tools (71)](#terminal--cli-tools)
 - [Testing & QA (72)](#testing--qa)
@@ -369,6 +369,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [AnyShare](https://anyshare.ai/) - Publishes a file, a folder or a .zip at a public link. A folder with an index.html is served as a static site, and PDFs, Markdown, JSON, CSV and code get their own viewers. Publishing needs no account, from the web, an HTTP API or a hosted MCP server. ([Read more](/details/anyshare.md)) `Freemium` `Free Plan` `Hosting` `API`
 - [Apache Airflow](https://airflow.apache.org/) - Platform for authoring and scheduling workflows as code. ([Read more](/details/apache-airflow.md)) `Open Source`
 - [Apache Kafka](https://kafka.apache.org/) - Distributed event streaming platform. ([Read more](/details/apache-kafka.md)) `Open Source`
+- [Apidly Cloud](https://apidly.com/) - CLI, REST API and MCP server for launching and managing GPU servers billed by the second from prepaid credit. ([Read more](/details/apidly-cloud.md)) `Paid` `CLI` `API`
 - [Appwrite](https://appwrite.io/) - Open-source backend platform with databases, auth, storage and functions. ([Read more](/details/appwrite.md)) `Open Source`
 - [Argo CD](https://argo-cd.readthedocs.io/) - Declarative GitOps continuous delivery tool for Kubernetes. ([Read more](/details/argo-cd.md)) `Open Source` `Kubernetes`
 - [Atlantis](https://www.runatlantis.io/) - Runs Terraform workflows through pull request comments. ([Read more](/details/atlantis.md)) `Open Source` `IaC` `Automation`
@@ -577,6 +578,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Uptime Kuma](https://uptime.kuma.pet/) - Self-hosted monitoring tool for tracking uptime of HTTP, TCP and other services. ([Read more](/details/uptime-kuma.md)) `Open Source` `Self-Hosted`
 - [UptimeRobot](https://uptimerobot.com/) - Website and service uptime monitoring with a free plan. ([Read more](/details/uptimerobot.md)) `Freemium` `Free Plan`
 - [Uptrace](https://uptrace.dev/) - OpenTelemetry-based APM with tracing, metrics and logs and a self-host option. ([Read more](/details/uptrace.md)) `Open Source`
+- [Upwatchly](https://upwatchly.com/) - Monitor HTTP endpoints, TCP services and cron jobs. Inspect incidents and response times through MCP. ([Read more](/details/upwatchly.md)) `Freemium` `Free Plan` `Monitoring`
 - [Vector](https://vector.dev/) - High-performance pipeline for collecting, transforming and routing logs and metrics. ([Read more](/details/vector.md)) `Open Source` `Logs`
 - [VictoriaMetrics](https://victoriametrics.com/) - Fast time-series database and monitoring solution compatible with Prometheus. ([Read more](/details/victoriametrics.md)) `Open Source`
 - [Vue DevTools](https://devtools.vuejs.org/) - Browser and standalone devtools for debugging Vue applications. ([Read more](/details/vue-devtools.md)) `Open Source`
