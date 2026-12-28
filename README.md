@@ -6,7 +6,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 
 - [AI Coding Assistants (26)](#ai-coding-assistants)
 - [API Development & Testing (52)](#api-development--testing)
-- [CI/CD & Build (49)](#cicd--build)
+- [CI/CD & Build (51)](#cicd--build)
 - [Code Editors & IDEs (38)](#code-editors--ides)
 - [Database Tools (69)](#database-tools)
 - [Design-to-Code & Frontend Tools (49)](#design-to-code--frontend-tools)
@@ -16,7 +16,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Observability & Debugging (77)](#observability--debugging)
 - [Security & Secrets (62)](#security--secrets)
 - [Terminal & CLI Tools (72)](#terminal--cli-tools)
-- [Testing & QA (72)](#testing--qa)
+- [Testing & QA (73)](#testing--qa)
 - [Version Control & Code Review (40)](#version-control--code-review)
 
 
@@ -116,6 +116,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Bitbucket Pipelines](https://www.atlassian.com/software/bitbucket/features/pipelines) - Built-in CI/CD for Bitbucket repositories configured in a YAML file. ([Read more](/details/bitbucket-pipelines.md)) `Freemium` `Free Plan` `CI/CD`
 - [Bitrise](https://bitrise.io/) - CI/CD platform specialized in mobile apps. ([Read more](/details/bitrise.md)) `Freemium` `Free Plan` `Mobile` `CI/CD`
 - [Blacksmith](https://www.blacksmith.sh/) - Faster GitHub Actions runners offered as a drop-in replacement. ([Read more](/details/blacksmith.md)) `Freemium` `Free Plan`
+- [BloodKit](https://github.com/z99wE/BloodKit) - Open-source CLI that checks WebAssembly npm packages before release (packed files, size budgets, function signatures and host imports) and packages Blood-language code as Wasm modules with JavaScript loaders and TypeScript declarations. ([Read more](/details/bloodkit.md)) `Open Source` `CLI` `CI/CD` `JavaScript` `TypeScript`
 - [Buck2](https://buck2.build/) - Meta's large-scale build system written in Rust. ([Read more](/details/buck2.md)) `Open Source` `Build` `Monorepo`
 - [Buildkite](https://buildkite.com/) - CI platform where builds run on agents you host while the control plane is managed. ([Read more](/details/buildkite.md)) `Paid` `CI/CD`
 - [Changesets](https://github.com/changesets/changesets) - Tool for managing versioning and changelogs in multi-package repositories. ([Read more](/details/changesets.md)) `Open Source`
@@ -155,6 +156,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Travis CI](https://www.travis-ci.com/) - Hosted CI service that builds and tests projects from GitHub and other hosts. ([Read more](/details/travis-ci.md)) `Paid` `CI/CD`
 - [Turborepo](https://turborepo.dev/) - High-performance build system for JavaScript and TypeScript monorepos with caching. ([Read more](/details/turborepo.md)) `Open Source` `Monorepo` `Build`
 - [Woodpecker CI](https://woodpecker-ci.org/) - Community fork of Drone with lightweight container-based pipelines. ([Read more](/details/woodpecker-ci.md)) `Open Source` `Self-Hosted` `CI/CD`
+- [Zipline](https://zipline.fast/) - Hosted Linux runners for GitHub Actions, from 2 to 64 vCPU, billed by the millisecond with free minutes every month. ([Read more](/details/zipline.md)) `Freemium` `Free Plan` `CI/CD` `CLI`
 
 ## Code Editors & IDEs
 
@@ -782,6 +784,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Schemathesis](https://schemathesis.io/) - Property-based test tool that generates API calls from OpenAPI or GraphQL schemas. ([Read more](/details/schemathesis.md)) `Open Source`
 - [Selenium](https://www.selenium.dev/) - Browser automation project and WebDriver standard used for cross-browser testing. ([Read more](/details/selenium.md)) `Open Source` `Browser`
 - [ShellCheck](https://www.shellcheck.net/) - Static analysis tool that finds bugs in shell scripts. ([Read more](/details/shellcheck.md)) `Open Source`
+- [Site Access Check](https://siteaccesscheck.com/en) - Hosted WCAG 2.2 accessibility scanner built on axe-core, with a remote MCP server for AI agents. ([Read more](/details/site-access-check.md)) `Freemium` `Free Plan` `Paid`
 - [SmartBear TestComplete](https://smartbear.com/product/testcomplete/) - Automated UI testing tool for desktop, web and mobile applications. ([Read more](/details/smartbear-testcomplete.md)) `Paid`
 - [SonarCloud](https://www.sonarsource.com/products/sonarcloud/) - Hosted version of SonarQube that analyzes pull requests and branches. ([Read more](/details/sonarcloud.md)) `Freemium` `Free Plan`
 - [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Code quality and security analysis server with a free community edition. ([Read more](/details/sonarqube.md)) `Freemium` `Free Plan`
