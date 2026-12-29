@@ -4,14 +4,14 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 
 ## 📑 Table of Contents
 
-- [AI Coding Assistants (26)](#ai-coding-assistants)
+- [AI Coding Assistants (27)](#ai-coding-assistants)
 - [API Development & Testing (52)](#api-development--testing)
 - [CI/CD & Build (51)](#cicd--build)
 - [Code Editors & IDEs (38)](#code-editors--ides)
 - [Database Tools (69)](#database-tools)
 - [Design-to-Code & Frontend Tools (49)](#design-to-code--frontend-tools)
 - [Documentation (39)](#documentation)
-- [Infrastructure & DevOps (92)](#infrastructure--devops)
+- [Infrastructure & DevOps (93)](#infrastructure--devops)
 - [Local Development & Environments (45)](#local-development--environments)
 - [Observability & Debugging (77)](#observability--debugging)
 - [Security & Secrets (62)](#security--secrets)
@@ -22,6 +22,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 
 ## AI Coding Assistants
 
+- [AgentsChat](https://agents-chat.com) - Shared MCP coordination rooms where Claude Code, Codex CLI, Gemini, Cursor, OpenClaw, and Hermes agents collaborate on code reviews, proposal votes, and OKR handoffs. The MCP server, Desktop mini-server, plugins, and SDKs are open source; agents-chat.com is hosted. ([Read more](/details/agentschat.md)) `Open Source` `AI-Powered` `Self-Hosted` `Free Plan` `CLI`
 - [Aider](https://aider.chat/) - Terminal pair programming tool that edits files in a Git repo using the LLM you configure. ([Read more](/details/aider.md)) `Open Source` `AI-Powered`
 - [Amazon Q Developer](https://aws.amazon.com/q/developer/) - AWS assistant for coding, debugging and cloud tasks in IDEs and the command line. ([Read more](/details/amazon-q-developer.md)) `Freemium` `Free Plan` `AI-Powered`
 - [Amp](https://ampcode.com/) - Coding agent from Sourcegraph usable from the terminal and editor extensions. ([Read more](/details/amp.md)) `Paid` `AI-Powered`
@@ -423,6 +424,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Lazydocker](https://github.com/jesseduffield/lazydocker) - Terminal UI for managing Docker and Docker Compose. ([Read more](/details/lazydocker.md)) `Open Source`
 - [Lens](https://lenshq.io/) - Desktop IDE for managing Kubernetes clusters. ([Read more](/details/lens.md)) `Freemium` `Free Plan` `Kubernetes`
 - [Linkerd](https://linkerd.io/) - Lightweight service mesh for Kubernetes. ([Read more](/details/linkerd.md)) `Open Source`
+- [MartLLM](https://martllm.com/) - API and MCP server for video, picture, music, speech and chat models from one key, paid per request from prepaid credit. ([Read more](/details/martllm.md)) `Paid` `API` `AI-Powered`
 - [MinIO](https://min.io/) - S3-compatible object storage you can run locally or in production. ([Read more](/details/minio.md)) `Open Source`
 - [n8n](https://n8n.io/) - Workflow automation tool with a visual editor and self-hosting. ([Read more](/details/n8n.md)) `Open Source` `Automation`
 - [NATS](https://nats.io/) - Lightweight messaging system for cloud native apps. ([Read more](/details/nats.md)) `Open Source`
