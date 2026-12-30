@@ -6,10 +6,10 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 
 - [AI Coding Assistants (27)](#ai-coding-assistants)
 - [API Development & Testing (52)](#api-development--testing)
-- [CI/CD & Build (51)](#cicd--build)
+- [CI/CD & Build (52)](#cicd--build)
 - [Code Editors & IDEs (38)](#code-editors--ides)
 - [Database Tools (69)](#database-tools)
-- [Design-to-Code & Frontend Tools (49)](#design-to-code--frontend-tools)
+- [Design-to-Code & Frontend Tools (50)](#design-to-code--frontend-tools)
 - [Documentation (39)](#documentation)
 - [Infrastructure & DevOps (93)](#infrastructure--devops)
 - [Local Development & Environments (45)](#local-development--environments)
@@ -118,6 +118,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Bitrise](https://bitrise.io/) - CI/CD platform specialized in mobile apps. ([Read more](/details/bitrise.md)) `Freemium` `Free Plan` `Mobile` `CI/CD`
 - [Blacksmith](https://www.blacksmith.sh/) - Faster GitHub Actions runners offered as a drop-in replacement. ([Read more](/details/blacksmith.md)) `Freemium` `Free Plan`
 - [BloodKit](https://github.com/z99wE/BloodKit) - Open-source CLI that checks WebAssembly npm packages before release (packed files, size budgets, function signatures and host imports) and packages Blood-language code as Wasm modules with JavaScript loaders and TypeScript declarations. ([Read more](/details/bloodkit.md)) `Open Source` `CLI` `CI/CD` `JavaScript` `TypeScript`
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Early-stage open-source CLI, written in Blood, that verifies, stores and unpacks OCI container image layers. It has no daemon and can't pull from a registry or build images yet. ([Read more](/details/bloodvessel.md)) `Open Source` `CLI` `Containers`
 - [Buck2](https://buck2.build/) - Meta's large-scale build system written in Rust. ([Read more](/details/buck2.md)) `Open Source` `Build` `Monorepo`
 - [Buildkite](https://buildkite.com/) - CI platform where builds run on agents you host while the control plane is managed. ([Read more](/details/buildkite.md)) `Paid` `CI/CD`
 - [Changesets](https://github.com/changesets/changesets) - Tool for managing versioning and changelogs in multi-package repositories. ([Read more](/details/changesets.md)) `Open Source`
@@ -308,6 +309,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Rollup](https://rollupjs.org/) - Module bundler for JavaScript that produces compact ES module builds. ([Read more](/details/rollup.md)) `Open Source` `Bundler`
 - [Rspack](https://rspack.rs/) - Rust-based bundler with webpack-compatible API and fast builds. ([Read more](/details/rspack.md)) `Open Source` `Bundler`
 - [shadcn/ui](https://ui.shadcn.com/) - Collection of copy-and-paste components built on Radix and Tailwind. ([Read more](/details/shadcn-ui.md)) `Open Source`
+- [Silt](https://silt.app/) - Mac app with a canvas where design engineers design on their live running React app, with real code underneath, using Claude Code, Codex or Cursor. ([Read more](/details/silt.md)) `Freemium` `Free Plan` `AI-Powered`
 - [Sketch](https://www.sketch.com/) - Native macOS vector design tool for interfaces. ([Read more](/details/sketch.md)) `Paid`
 - [Storybook](https://storybook.js.org/) - Workshop for building and testing UI components in isolation. ([Read more](/details/storybook.md)) `Open Source`
 - [Subframe](https://www.subframe.com/) - Visual UI editor that exports React and Tailwind components. ([Read more](/details/subframe.md)) `Freemium` `Free Plan`
